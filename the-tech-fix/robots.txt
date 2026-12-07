@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://janmesh-kumar.github.io/the-tech-fix/sitemap.xml
