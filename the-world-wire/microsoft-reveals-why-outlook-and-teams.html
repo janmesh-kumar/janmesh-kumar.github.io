@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft reveals why Outlook and Teams went down worldwide: a hidden bug since July | The World Wire</title>
+<meta name="description" content="Microsoft reveals why Outlook and Teams went down worldwide: a hidden bug since July">
+<link rel="stylesheet" href="https://janmesh-kumar.github.io/the-world-wire/style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="https://janmesh-kumar.github.io/the-world-wire/">The World Wire</a>
+<nav><a href="https://janmesh-kumar.github.io/the-world-wire/privacy-policy.html">Privacy Policy</a>
+<a href="https://janmesh-kumar.github.io/the-world-wire/contact.html">Contact</a>
+<a href="https://janmesh-kumar.github.io/the-world-wire/disclaimer.html">Disclaimer</a>
+<a href="https://janmesh-kumar.github.io/the-world-wire/about-us.html">About Us</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Microsoft reveals why Outlook and Teams went down worldwide: a hidden bug since July</h1>
+<p class="meta">Published 2026-11-16</p>
+<p style="text-align:center;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg/1280px-Microsoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg" alt="Aerial view of the Microsoft campus in Redmond" style="width:100%;height:auto;display:block;margin:0 auto;" /></p>
+<p><em>Photo: Wikimedia Commons — Atomic Taco (CC BY-SA 2.0)</em></p>
+<p>Microsoft has explained what knocked Outlook, Teams and other Microsoft 365 services offline around the world last week — and the answer is uncomfortable. A hidden software defect, introduced in July, sat undetected for more than three months before a routine traffic shift and a shortage of servers combined to bring the system down. At the worst point, more than 80% of the servers behind the company's networking gateway had stopped responding.</p>
+<p>The outage ran from 4:20 pm UTC on Wednesday, 12 November to 4:10 pm UTC on Thursday, 13 November — almost 24 hours during which many users could not reach their email. In a preliminary report published on 15 November and summarised by executive vice-president Charles Lamanna, Microsoft identified three factors that combined to cause the failure.</p>
+<p>The first was the latent defect itself. It came from a fix prepared specifically for the Microsoft 365 networking gateway servers, and it caused servers to become overwhelmed and unresponsive under certain load conditions. The change began rolling out in July and ran worldwide for more than three months without any visible impact. Microsoft admitted its load testing had not caught the problem, because the tests focused on weaker hardware with fewer processor cores — while the defect is worse on newer machines with more cores.</p>
+<h2>Three factors, one cascading failure</h2>
+<p>The second factor arrived about 15 hours before the outage, when Microsoft Teams shifted from an alternative gateway to the primary gateway that also supports Exchange Online, the platform behind Outlook. The move increased the load on that gateway and changed its traffic patterns — part of normal operations, the company said. The third factor was capacity: nearly 14% of the gateway's server capacity was already out of service because of an unrelated issue from the previous day.</p>
+<p>Together, the higher load and reduced capacity triggered the dormant bug during peak traffic hours in the United States. As servers failed, automated systems moved traffic to healthy ones, which then hit the same defect, causing a cascading failure. Within less than two hours, more than 80% of the gateway's servers were unresponsive. Engineers eventually corrected the affected code and restarted servers in phases.</p>
+<h2>Why it matters</h2>
+<p>Microsoft stressed that the incident was not a cyberattack and was not caused by AI systems, and that the defect does not affect general Windows deployments. But it is the fourth major Microsoft 365 failure this year tied to the company's own changes, and it raises an awkward question: how does a fix pass months of testing, then fail when ordinary traffic moves? The final incident report, due on 20 November, is expected to set out added capacity, better monitoring of traffic shifts and new guardrails on how traffic is distributed. For the millions who depend on Outlook and Teams every working day, the test will be the next time traffic moves — and nothing breaks.</p>
+<p>Source: <a href="https://www.thehindubusinessline.com/info-tech/microsoft-admits-over-80-servers-were-down-at-peak-of-global-outage-last-week/article71708566.ece">The Hindu BusinessLine</a></p>
+</main>
+<footer>
+<div class="wrap"><p>&copy; 2026 The World Wire. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
