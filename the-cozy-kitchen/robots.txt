@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://janmesh-kumar.github.io/the-cozy-kitchen/sitemap.xml
+
