@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Set Up a VPN on Your Router | The Tech Fix</title>
+<meta name="description" content="How to Set Up a VPN on Your Router">
+<link rel="stylesheet" href="https://janmesh-kumar.github.io/the-tech-fix/style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="https://janmesh-kumar.github.io/the-tech-fix/">The Tech Fix</a>
+<nav><a href="https://janmesh-kumar.github.io/the-tech-fix/about.html">About</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/privacy-policy.html">Privacy Policy</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/contact.html">Contact</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/disclaimer.html">Disclaimer</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/quick-fixes.html">Quick Fixes</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/start-here.html">Start Here</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>How to Set Up a VPN on Your Router</h1>
+<p class="meta">Published 2026-12-03</p>
+<p>A VPN app protects one device. A VPN on your router protects everything in your house at once: your laptop, your phone, your smart TV, your game console, your kid&#x27;s tablet, and your guest&#x27;s phone, all without installing anything on any of them. It also protects the devices that cannot run a VPN app at all, which is most of them. A smart TV, a PlayStation, and an Amazon Echo cannot install a VPN, but they can all sit behind a router that runs one. This guide explains how a router VPN works, which routers can do it, and how to set it up step by step, including the trade-offs you should know before you start.</p>
+<a name='more'></a>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Netgear_N300_wireless_router_n01.jpg/1280px-Netgear_N300_wireless_router_n01.jpg" alt="How to Set Up a VPN on Your Router" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Marie-Lan Nguyen, CC BY 2.5, via Wikimedia Commons</p>
+</div>
+<h2>At a glance</h2>
+<p><b>Time needed:</b> 30 to 60 minutes if your router already supports a VPN; two to three hours if you need to install new firmware. <b>Difficulty:</b> Moderate. You will be changing settings in your router&#x27;s admin page, and you need to be comfortable following instructions carefully. <b>What you&#x27;ll need:</b> A router that supports VPN client mode, a paid VPN subscription, a computer connected to the router, and your router&#x27;s admin password. <b>Cost:</b> A VPN subscription costs $3 to $13 a month depending on the plan. A VPN-ready router costs $80 to $250. <b>The one thing to know first:</b> Check whether your router supports a VPN before you buy a subscription.</p>
+<h2>How a router VPN works</h2>
+<p>A VPN, a virtual private network, encrypts your internet traffic and sends it through a server run by the VPN company, so your internet provider and anyone on the network cannot see what you are doing, and websites see the VPN server&#x27;s location instead of yours. When the VPN runs on your phone or laptop, it protects that one device. When it runs on your router, it protects every device connected to that router, because all of their traffic passes through the router first.</p>
+<p>The benefit is coverage. A smart TV cannot run a VPN app, but it can stream through a router VPN. A game console cannot run a VPN app, but it can play through one. A guest who connects to your Wi-Fi is protected without doing anything. And you never have to remember to turn the VPN on, because it is always on. The trade-off is speed. A router&#x27;s processor is weaker than a phone&#x27;s or a laptop&#x27;s, and encrypting all of your household&#x27;s traffic is hard work for it. Expect your internet speed to drop by 20 to 50 percent when the VPN is running on the router. A 300 Mbps connection might deliver 150 to 200 Mbps through a router VPN, which is still plenty for streaming and video calls, but it is slower.</p>
+<h2>First: does your router support it?</h2>
+<p>Not every router can run a VPN, and this is the step where most people get stuck. Open your router&#x27;s admin page by typing its address into a browser. It is usually 192.168.1.1 or 192.168.0.1, and the address and the default password are printed on a sticker on the bottom of the router. Log in, and look for a section called VPN, VPN Client, or OpenVPN. If you find it, your router supports a VPN, and you can use this guide. If you do not find it, your router cannot do it, and you have two options.</p>
+<p>The first option is to buy a VPN-ready router. Asus is the best choice for most people, because its Asuswrt firmware has VPN support built in, including WireGuard, which is faster than the older OpenVPN. The Asus RT-AX58U costs about $130 and handles a VPN well. Netgear&#x27;s Nighthawk line, such as the RAX50 at about $200, also has VPN support built in. TP-Link&#x27;s Archer AX6000, at about $180, supports OpenVPN and WireGuard too. These prices are typical US retail prices in late 2026, and they change with sales.</p>
+<p>The second option is to install new firmware on a router you already own. DD-WRT and OpenWrt are free, open-source firmware that add VPN support to many routers, and they are powerful, but installing them is a real project. It takes an hour or two, it requires following the instructions for your exact router model, and if you flash the wrong file, you can brick the router, which means it stops working entirely.</p>
+<h2>Choose a VPN that supports routers</h2>
+<p>Not every VPN provider supports routers. The ones that do publish setup guides and configuration files for routers, and that is what you want. NordVPN, ExpressVPN, and Surfshark all support routers, and all three publish step-by-step guides for Asus, Netgear, and TP-Link routers. Proton VPN also supports routers and publishes configuration files.</p>
+<p>When you choose, look for two things. First, make sure the provider supports WireGuard, which is the newer, faster VPN protocol, or its own version of it, such as NordVPN&#x27;s NordLynx. WireGuard is much faster on a router than OpenVPN, and on a weak router processor the difference can be 100 Mbps or more. Second, check the price. A two-year plan from NordVPN or Surfshark costs about $3 to $4 a month, and a monthly plan costs about $13.</p>
+<h2>Setting it up on an Asus router</h2>
+<p>Asus routers are the easiest to set up, so this is the example. The steps are similar on Netgear and TP-Link, but the menus have different names, so follow your VPN provider&#x27;s guide for your exact model.</p>
+<p>First, sign in to your VPN provider&#x27;s website, go to the manual setup or router setup page, and choose WireGuard if it is offered. The provider will give you a configuration file, usually a small text file ending in .conf, and sometimes a username and password. Download that file to your computer.</p>
+<p>Next, open your router&#x27;s admin page at 192.168.1.1 and log in. Go to VPN, then VPN Client, and click Add profile. Choose WireGuard, then Import, and select the configuration file you downloaded. Give the profile a name, such as the country of the server, and save it. Go back to the VPN Client page, turn the profile on, and wait a minute. The router will connect to the VPN server, and the status should change to Connected.</p>
+<p>Now test it. Visit a site that shows your IP address, such as whatismyipaddress.com, from a device connected to the router. The location it shows should be the VPN server&#x27;s location, not yours. If it still shows your real location, the VPN is not active, and you should check the router&#x27;s VPN log for an error. The most common error is a wrong username or password in the configuration file, and re-downloading the file from the provider usually fixes it.</p>
+<p>Whatever router you have, the rule is the same: download the configuration from your VPN provider, do not write it by hand, and test the connection from a device on the network before you call the job done.</p>
+<h2>What changes in your house, and what to watch for</h2>
+<p>Once the VPN is running on the router, everything on your network goes through it. Most of the time you will not notice. Streaming services work, video calls work, and the internet feels the same, just a little slower. But there are two things to watch for.</p>
+<p>First, some banking apps and websites block VPN traffic. If your bank&#x27;s website stops working, or a streaming service says you are in the wrong country, you will need to turn the VPN off for that device, or set up a split tunnel, which is a rule that sends some devices outside the VPN. Asus routers let you set this per device in the VPN Client page, under the policy rules.</p>
+<p>Second, the speed drop is real. Test your speed at speedtest.net before and after turning the VPN on. If your speed drops by more than half, try a different VPN server, preferably one closer to you. A server in your own country is always faster than one on the other side of the world. And if your router is old, it may be the bottleneck: a router with a slow processor cannot encrypt fast, and no setting will fix that. That is the moment to buy a better router.</p>
+<h2>Common mistakes to avoid</h2>
+<p>Buying a VPN subscription before checking the router is the biggest mistake. The subscription is useless if the router cannot run it. Check the router first, then buy the subscription.</p>
+<p>Choosing OpenVPN when WireGuard is available is the second mistake. WireGuard is faster, and on a router the speed difference is large. Use WireGuard if your router and your provider both support it.</p>
+<p>Flashing the wrong firmware is the third mistake, and the one that can kill a router. Only install firmware made for your exact router model, and only from the official DD-WRT or OpenWrt site. A wrong file can brick the router permanently.</p>
+<p>Forgetting to test the connection is the fourth mistake. A VPN that is configured but not connected gives you the worst of both worlds: slower internet and no protection. Check your IP address from a device on the network after every change.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Is a VPN on my router legal?</b> Yes. Using a VPN is legal in the United States. It is a privacy tool, and millions of people and businesses use one every day.</p>
+<p><b>Will a router VPN slow down my internet?</b> Yes, by 20 to 50 percent, because the router has to encrypt all of your household&#x27;s traffic. A 300 Mbps connection will usually deliver 150 to 200 Mbps through a router VPN. That is still fast enough for streaming in 4K and for video calls, but if your connection is slow to begin with, the drop will be noticeable.</p>
+<p><b>Can I use a VPN on my router and a VPN app on my phone at the same time?</b> You can, but you should not. Running two VPNs at once routes your traffic through two servers, which makes it much slower and can break some apps.</p>
+<p>A router VPN is the set-it-and-forget-it version of online privacy. Check that your router supports it, pick a provider that publishes router setup guides, and follow the provider&#x27;s guide for your exact model.</p>
+<h2>Keep reading</h2>
+<p>- <a href="https://janmesh-kumar.github.io/the-tech-fix/what-is-a-vpn-do-you-actually-need-one.html">What Is a VPN? Do You Actually Need One?</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-set-up-a-mesh-wi-fi-system-at-home.html">How to Set Up a Mesh Wi-Fi System at Home</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/wi-fi-not-working-how-to-fix-your-home-internet-step-by-step.html">Wi-Fi Not Working? How to Fix Your Home Internet Step by Step</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-use-find-my-iphone-and-find-my-device-to-locate-a-lost-phone.html">How to Use Find My iPhone (and Find My Device) to Locate a Lost Phone</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-choose-a-laptop-for-college-in-2026.html">How to Choose a Laptop for College in 2026</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-use-your-phone-as-a-webcam-for-video-calls.html">How to Use Your Phone as a Webcam for Video Calls</a></p>
+</main>
+<footer>
+<div class="wrap"><p>&copy; 2026 The Tech Fix. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
