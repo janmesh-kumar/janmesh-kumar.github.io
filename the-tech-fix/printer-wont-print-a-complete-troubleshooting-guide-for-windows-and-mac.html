@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printer Won&#x27;t Print? A Complete Troubleshooting Guide for Windows and Mac | The Tech Fix</title>
+<meta name="description" content="Printer Won&#x27;t Print? A Complete Troubleshooting Guide for Windows and Mac">
+<link rel="stylesheet" href="https://janmesh-kumar.github.io/the-tech-fix/style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="https://janmesh-kumar.github.io/the-tech-fix/">The Tech Fix</a>
+<nav><a href="https://janmesh-kumar.github.io/the-tech-fix/about.html">About</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/privacy-policy.html">Privacy Policy</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/contact.html">Contact</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/disclaimer.html">Disclaimer</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/quick-fixes.html">Quick Fixes</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/start-here.html">Start Here</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Printer Won&#x27;t Print? A Complete Troubleshooting Guide for Windows and Mac</h1>
+<p class="meta">Published 2026-11-21</p>
+<div style="text-align: center;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/HP_DeskJet_2630_All-in-One_Printer.jpg/1280px-HP_DeskJet_2630_All-in-One_Printer.jpg" alt="Printer Won't Print? A Complete Troubleshooting Guide for Windows and Mac" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Kskhh, CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<p>You hit Print, the document vanishes into the void, and the printer sits there doing absolutely nothing. Printer problems are famously frustrating, because the printer, the computer, and the network can each be at fault, and they all blame each other. The trick is to work through the causes in order, from the simplest to the least likely, instead of randomly reinstalling drivers. This guide does exactly that, for both Windows 11 and Mac.</p>
+<p><b>At a glance — Time needed:</b> 10 to 30 minutes for most fixes, longer if a driver reinstall is needed. <b>Difficulty:</b> Easy. No tools required, though a flashlight helps for paper jams. <b>You'll need:</b> Access to the printer, the USB cable if it uses one, the printer's model number, and your Wi-Fi password if it is a wireless printer.</p>
+<h2>Check the power and cables first</h2>
+<p>It sounds obvious, and that is exactly why it gets skipped. Check that the printer is actually on and not in sleep mode. Press the power button once, wait for the printer to wake, and try again. Next, check the cable. If it is a USB printer, unplug the cable from both ends and plug it back in firmly, and try a different USB port on the computer. If it is a wireless printer, skip to the network section below, but first confirm the printer is not showing an error on its own little screen.</p>
+<h2>Clear the print queue</h2>
+<p>A stuck print job is the single most common cause of a printer that will not print. One bad job, often a large file or a document with a corrupted font, jams the queue, and every job behind it waits forever. On Windows 11, open Settings, then Bluetooth &amp; devices, then Printers &amp; scanners, click your printer, and click Open print queue. You will see the list of waiting jobs. Right-click the stuck job and choose Cancel. Then try printing a simple one-page document. On a Mac, open System Settings, then Printers &amp; Scanners, select your printer, and click Open Print Queue. From there, select the stuck jobs and click the X to delete them.</p>
+<h2>Restart the print spooler on Windows, or reset printing on a Mac</h2>
+<p>On Windows, printing is handled by a background service called the print spooler, and when it crashes or freezes, nothing prints, even though the printer looks fine. Press Windows + R, type services.msc, and press Enter. Scroll down to Print Spooler, right-click it, and choose Restart. If Restart is greyed out, choose Stop, wait a few seconds, then choose Start. You can also delete the spooled job files in C:\Windows\System32\spool\PRINTERS, which is safe, then restart the spooler and try again. On a Mac, the equivalent fix is resetting the printing system. Open System Settings, then Printers &amp; Scanners, right-click in the list of printers, and choose Reset printing system. This removes all printers, so you will need to add yours again afterward. Only use it when the queue is clear and the printer still will not respond.</p>
+<h2>Fix a printer that shows as offline</h2>
+<p>A printer showing offline is one of the most confusing messages, because the printer is sitting right there, powered on, and clearly not offline. On Windows, the usual cause is a setting that tells Windows to use the printer offline. Open Settings, then Bluetooth &amp; devices, then Printers &amp; scanners, click your printer, then Open print queue. Click Printer in the menu bar at the top and make sure Use Printer Offline is not checked. If it is checked, click it to uncheck it. Another cause is the printer's IP address changing when the router restarts, leaving the computer looking at the old address. Removing the printer and adding it again forces the computer to find it fresh, on Windows from Printers &amp; scanners and on a Mac with the minus and plus buttons.</p>
+<h2>Make sure a Wi-Fi printer is on the right network</h2>
+<p>Wireless printers only work when the printer and the computer are on the same Wi-Fi network, and this is where things quietly go wrong. The most common case is a home with two network names, a 2.4 GHz network and a 5 GHz network, and the printer is on one while the computer is on the other. Most printers only support 2.4 GHz, so if your computer is on the 5 GHz band, they cannot see each other. Connect your computer to the 2.4 GHz network temporarily and try printing. Print a network configuration page from the printer's screen menu under Settings, then Network, and check which network it shows. If it is the wrong one, select your network and type the password. Also check that the printer is not too far from the router. A printer in a far bedroom with one bar of signal will drop jobs silently.</p>
+<h2>Reinstall the driver from the manufacturer's website</h2>
+<p>If the queue is clear, the spooler is running, and the printer is online but still will not print, the driver is the next suspect. A driver is the software that lets Windows or macOS talk to the printer, and it can break after a system update. The right way to fix it is to download a fresh driver from the manufacturer's own website, not from a random driver-download site. Go to the support page for HP, Canon, Epson, or Brother, type in your exact model number, and download the driver for your operating system. Before installing it, remove the old printer first. On Windows 11, go to Settings, then Bluetooth &amp; devices, then Printers &amp; scanners, click the printer, and choose Remove. On a Mac, select the printer in System Settings and click the minus button. Then run the installer you downloaded and follow its steps.</p>
+<h2>Print a test page and check the ink</h2>
+<p>Once the printer is responding again, print a test page before you try your real document. On Windows, go to Settings, then Bluetooth &amp; devices, then Printers &amp; scanners, click your printer, then Printer properties, and click Print Test Page. On a Mac, open System Settings, then Printers &amp; Scanners, select the printer, and click Print Test Page if the option is available, or use the printer's own menu. If the test page comes out blank or faded, the problem is ink or nozzles, not the connection. Check the ink levels first. A printer that has sat unused for weeks can also have clogged nozzles, where dried ink blocks the tiny holes that spray ink onto the page. Most printers have a cleaning cycle in their software or in the screen menu, usually under Maintenance or Tools, and running it once or twice usually clears the blockage. Do not run the cleaning cycle more than two or three times. It uses a lot of ink, and if that does not fix it, the cartridge or print head is the problem.</p>
+<h2>Clear a paper jam safely</h2>
+<p>Paper jams look scary, but they are usually simple. First, turn the printer off. Pulling paper out of a printer that is still trying to feed it can tear the sheet and leave pieces inside, which cause the next jam. Open the access panels and look for the paper. Pull it out slowly and steadily in the direction the paper normally travels, not backward, because pulling against the rollers can damage them. Also load paper correctly: fan the stack, do not overfill past the marked line, and slide the guides so they touch the edges without squeezing. Damp or curled paper jams far more often than dry flat paper, so store your paper in a dry place and do not use sheets that have been sitting in a humid room.</p>
+<h2>When to stop and call support</h2>
+<p>Some printer problems are not worth more of your time. If the printer makes grinding or clicking noises, if it shows an error code that does not clear after a restart, or if ink is leaking inside the machine, stop and call the manufacturer's support line or a local repair shop. Continuing to force it can turn a small repair into a dead printer. Before you call, note the exact model number, the error message or code on the screen, and what you have already tried. Support will ask, and having the answers ready saves a long call. A basic $60 inkjet is rarely worth a $50 repair, while a $300 laser printer usually is. Sometimes the right fix is a new printer.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Why does my printer work from my phone but not my computer?</b> Because the phone and the computer reach the printer by different routes. Phones usually use AirPrint or the manufacturer's app, which finds the printer on the network directly. The computer relies on a driver and a queue, which can break independently. Clearing the queue and reinstalling the driver on the computer usually fixes it.</p>
+<p><b>My printer says it is out of ink, but I just replaced the cartridge. What happened?</b> The printer may not have recognized the new cartridge. Take it out, check that the protective tape and clips are fully removed, wipe the copper contacts gently with a dry cloth, and put it back until it clicks.</p>
+<p><b>Why does my printer print blank pages?</b> Blank pages usually mean an ink problem, not a connection problem. Run the printer's cleaning cycle once or twice, check that the cartridges are not empty, and print a test page. If the test page is still blank after cleaning, try a replacement cartridge.</p>
+<h2>Common mistakes to avoid</h2>
+<p>Reinstalling the driver before clearing the print queue is the most common mistake. Always clear the queue first, restart the spooler, and only then touch the driver.</p>
+<p>Downloading drivers from random driver sites instead of the manufacturer's website is risky. Go to HP, Canon, Epson, or Brother directly.</p>
+<p>Yanking jammed paper out while the printer is still on is a good way to tear the sheet and damage the rollers. Turn the printer off first, pull slowly in the direction the paper travels, and check for torn pieces with a flashlight.</p>
+<p>Running the cleaning cycle over and over wastes ink. Two or three cycles are enough to clear a clog. If it is still not printing, the cartridge or print head needs replacing.</p>
+<h2>Keep reading</h2>
+<p>- <a href="https://janmesh-kumar.github.io/the-tech-fix/why-is-my-windows-pc-so-slow-12-fixes-that-actually-work.html">Why Is My Windows PC So Slow? 9 Fixes That Actually Work</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/computer-wont-turn-on-what-to-check-before-you-call-for-help.html">Computer Won't Turn On? What to Check Before You Call for Help</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/wi-fi-not-working-how-to-fix-your-home-internet-step-by-step.html">Wi-Fi Not Working? How to Fix Your Home Internet Step by Step</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/laptop-overheating-and-fan-always-loud-how-to-cool-it-down.html">Laptop Overheating and Fan Always Loud? How to Cool It Down</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/not-receiving-emails-how-to-fix-gmail-and-outlook-delivery-problems.html">Not Receiving Emails? How to Fix Gmail and Outlook Delivery Problems</a></p>
+</main>
+<footer>
+<div class="wrap"><p>&copy; 2026 The Tech Fix. All rights reserved.</p></div>
+</footer>
+</body>
+</html>

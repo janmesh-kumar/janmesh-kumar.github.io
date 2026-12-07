@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printer Showing Offline? How to Get It Printing Again on Windows and Mac | The Tech Fix</title>
+<meta name="description" content="Printer Showing Offline? How to Get It Printing Again on Windows and Mac">
+<link rel="stylesheet" href="https://janmesh-kumar.github.io/the-tech-fix/style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="https://janmesh-kumar.github.io/the-tech-fix/">The Tech Fix</a>
+<nav><a href="https://janmesh-kumar.github.io/the-tech-fix/about.html">About</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/privacy-policy.html">Privacy Policy</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/contact.html">Contact</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/disclaimer.html">Disclaimer</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/quick-fixes.html">Quick Fixes</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/start-here.html">Start Here</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Printer Showing Offline? How to Get It Printing Again on Windows and Mac</h1>
+<p class="meta">Published 2026-11-22</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/HP_inkjet_printer.jpg/1280px-HP_inkjet_printer.jpg" alt="Printer Showing Offline? How to Get It Printing Again on Windows and Mac" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Misaochan, CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<p>Your printer is on, it has paper, it printed fine yesterday, and now your computer insists it is offline. The word "offline" here doesn't mean the printer is broken. It means your computer can't reach it, and the cause is usually small: the printer slipped onto a different Wi-Fi network, a stuck print job is blocking the queue, or the printer's address on your network changed overnight. This guide works through the fixes in order, starting with the ones that take a minute, and it covers both Windows 11 and Mac, because the steps are different in the places that matter.</p>
+<p><b>At a glance — Time needed:</b> 5 minutes for the quick checks, 15 to 30 minutes if drivers or network settings are involved. <b>Difficulty:</b> Easy to moderate. <b>You&#x27;ll need:</b> The printer, your Wi-Fi password, and the printer's model number if you need a driver.</p>
+<h2>The 60-second checks that fix most cases</h2>
+<p>Start with the printer itself. Look at the lights. Most printers have a small Wi-Fi light that should be solid, not blinking. A blinking Wi-Fi light means the printer is not connected to your network at all, which is the most common cause of the offline message. If it is blinking, the printer lost its Wi-Fi connection, and the fix is on the printer, not the computer. Use the printer's control panel to reconnect it to your Wi-Fi, or press the WPS button on the printer and then the WPS button on your router within two minutes, if your router has one.</p>
+<p>Check that the printer and the computer are on the same network. This sounds obvious, but it catches people constantly. If your phone set the printer up on the 5 GHz band and your laptop is on the 2.4 GHz band with a different network name, or if the computer accidentally joined a neighbor's open network or a phone hotspot, the computer and the printer cannot see each other. On Windows, click the Wi-Fi icon in the taskbar and check the network name. On a Mac, click the Wi-Fi icon in the menu bar. On the printer, print a network configuration page from its control panel, which shows the network name it is on. The names must match exactly.</p>
+<p>Then check the simple physical things. Is there paper in the tray, and is the paper light off? Is a door open? Is there a paper jam, even a tiny scrap? Many printers report themselves as offline when they have a hardware problem they can't describe any better. Open and close the paper tray and the cartridge door, and clear any jammed paper by pulling it gently in the direction it feeds, not against it. Finally, restart both the printer and the computer. Turn the printer off, unplug it for 30 seconds, plug it back in, and then restart the computer. A surprising number of offline printers come back after that.</p>
+<h2>Fix it on Windows 11</h2>
+<p>If the quick checks didn't work, open Settings, then Bluetooth &amp; devices, then Printers &amp; scanners, and click your printer. If it says Offline under the name, click Open print queue and look at the jobs waiting there. A single stuck job can block everything behind it. Right-click any stuck job and choose Cancel, or click Printer in the menu and choose Cancel All Documents. Then, in the same menu, make sure "Use Printer Offline" is not checked. That setting is the classic trap: someone, or some update, turned it on, and Windows will refuse to send anything to the printer until it is turned off. Click it once to uncheck it, and the printer often comes straight back.</p>
+<p>If the queue is empty and the setting is off, remove the printer and add it again. In Printers &amp; scanners, click the printer, choose Remove, then click Add device and let Windows find it. This forces Windows to set up a fresh connection and usually fixes a printer whose address changed. When Windows asks, let it install the driver it suggests, or choose the one from the printer maker if you have it.</p>
+<p>If the printer keeps going offline every day or two, the cause is usually the print spooler, the background service that handles print jobs. Press the Windows key, type "services", and open the Services app. Scroll down to Print Spooler, right-click it, and choose Restart. That clears the service without a reboot. If the spooler stops again soon after, there may be a bad driver, and the next step is to reinstall it. Download the latest driver from the printer maker's own website, HP, Canon, Epson, or Brother, using your exact model number. Never download drivers from a random "driver download" site. Those sites are a common source of malware, and they are exactly the kind of thing our malware guide warns about.</p>
+<h2>Fix it on Mac</h2>
+<p>On a Mac, open System Settings, then Printers &amp; Scanners, and click your printer. If it shows as offline, first check the queue: double-click the printer to open its queue window, and delete any stuck jobs by selecting them and clicking the X. Then click the printer's name in the queue window and make sure the printer is set as the default if it is the one you use most.</p>
+<p>If the queue is clear and it still shows offline, remove the printer and add it again. In Printers &amp; Scanners, select the printer and click the minus button to remove it, then click the plus button and let the Mac find it. Macs usually download the right driver automatically from Apple, so this is often all it takes.</p>
+<p>When a Mac printer keeps going offline, or the Mac finds the printer but every job fails, resetting the printing system is the deeper fix. In Printers &amp; Scanners, right-click or Control-click in the empty space of the printer list and choose Reset printing system. This removes all printers and their settings, so you will need to add your printers again afterwards, and you will need to re-enter any custom settings. It sounds drastic, but it clears out corrupted printer files that no amount of removing and re-adding will fix, and it is the step Apple support itself recommends when printing problems won't quit.</p>
+<h2>When the network is the real problem</h2>
+<p>Some printers go offline again and again because of how your network hands out addresses. Every device on your network gets an IP address from the router, and most routers hand them out temporarily. When the printer is off overnight, the router may give its address to another device, and when the printer wakes up, it gets a new address. Your computer, meanwhile, is still trying to print to the old one. The printer works, the computer works, and they are talking past each other.</p>
+<p>The fix is to give the printer a permanent address. The easiest way is through your router's admin page, under DHCP reservation or address reservation, where you can tie the printer's address to its hardware address, which is printed on the printer's network page. If your router's settings are intimidating, there is a simpler workaround: connect the printer to the 2.4 GHz band instead of 5 GHz, if you have a choice. The 2.4 GHz band reaches further and holds a connection more reliably through walls, and printers, which move very little data, do not need the speed of 5 GHz. A printer that stays connected is worth more than a printer on the faster band.</p>
+<p>Also check for a firmware update for the printer itself. Printer makers release updates that fix Wi-Fi bugs, and a printer that has never been updated can have connection problems its maker solved years ago. Check the maker's support site for your model, or use the maker's app, like HP Smart or the Epson Smart Panel, which usually offers the update directly.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Why does my printer say offline when it is on and connected to Wi-Fi?</b> Because "offline" means your computer can't reach it, not that the printer is off. The usual causes are the printer and computer on different networks, a stuck print job, the "Use Printer Offline" setting, or the printer's network address changing. Work through the checks in order and one of them will usually be the answer.</p>
+<p><b>Should I use a USB cable instead of Wi-Fi?</b> If the printer sits next to your computer, yes. A USB connection is the most reliable way to print, and it removes the whole category of network problems. Plug the cable in, let the computer detect the printer, and print. For a printer shared by a whole household, Wi-Fi is worth the trouble, but for one desk, USB is simpler.</p>
+<p><b>My printer works from my phone but not my computer. Why?</b> Your phone is probably using the maker's app, like HP Smart, which talks to the printer through the maker's cloud service, while your computer is trying to reach the printer directly on your local network. That split points to a local network problem: the computer and printer are on different networks, or the printer's address changed. Fix the network side and the computer will work too.</p>
+<h2>Common mistakes to avoid</h2>
+<p>Reinstalling the driver first, before checking the network and the queue, is the most common mistake. A new driver won't help a printer that is on the wrong Wi-Fi network, and it wastes half an hour.</p>
+<p>Downloading drivers from search-result driver sites is the second. Only ever get a driver from the printer maker's own website. Random driver sites bundle adware and worse, and a printer driver has deep access to your computer.</p>
+<p>Pulling jammed paper out backwards is the third. Paper feeds in one direction, and yanking it the other way can leave a scrap inside or damage the rollers. Pull slowly, in the direction the paper travels, and check for torn pieces afterwards.</p>
+<p>Leaving the printer off for months and then expecting it to work is the fourth. Inkjet printers clog when they sit unused, because ink dries in the print head. Print a test page every couple of weeks, or run the printer's cleaning cycle from its control panel before you declare it dead.</p>
+<h2>Keep reading</h2>
+<p>- <a href="https://janmesh-kumar.github.io/the-tech-fix/printer-wont-print-a-complete-troubleshooting-guide-for-windows-and-mac.html">Printer Won't Print? A Complete Troubleshooting Guide for Windows and Mac</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/wi-fi-not-working-how-to-fix-your-home-internet-step-by-step.html">Wi-Fi Not Working? How to Fix Your Home Internet Step by Step</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-set-up-a-mesh-wi-fi-system-at-home.html">How to Set Up a Mesh Wi-Fi System at Home</a> - <a href="https://janmesh-kumar.github.io/the-tech-fix/computer-wont-turn-on-what-to-check-before-you-call-for-help.html">Computer Won't Turn On? What to Check Before You Call for Help</a></p>
+</main>
+<footer>
+<div class="wrap"><p>&copy; 2026 The Tech Fix. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
