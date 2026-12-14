@@ -1,0 +1,61 @@
+POST 03 — slot C — SCHEDULED 16:30 IST 14 Dec 2026
+Title: How to Clean a Bathroom Exhaust Fan
+Labels: Bathroom Cleaning, Exhaust Fan, Mold Prevention
+Slug: how-to-clean-a-bathroom-exhaust-fan
+Search description: Clean a bathroom exhaust fan safely: turn power off, wash the grille, vacuum dust from the housing, and cut winter bathroom moisture and mold.
+HTML body (paste verbatim):
+----- BEGIN HTML POST 03 -----
+<p>In winter the bathroom window stays shut, the showers get hotter and longer, and the mirror fogs so thick you could write your name in it. That moisture has to go somewhere, and the exhaust fan is supposed to carry it outside. But look up at the grille. If it is gray with dust and lint, the fan is moving a fraction of the air it should, and the rest of that steam settles on walls, grout, and ceiling paint, exactly where mold likes to start. Cleaning a bathroom exhaust fan takes about half an hour, costs almost nothing, and restores airflow you can feel. The one nonnegotiable rule is safety: the power goes off before anything comes apart. Here is how to clean the grille, the housing, and the fan blades without bending anything or putting yourself at risk.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bathroom_exhaust_fan.jpg/1280px-Bathroom_exhaust_fan.jpg" alt="How to Clean a Bathroom Exhaust Fan" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Antonio Mette, CC BY 3.0, via Wikimedia Commons</p>
+</div>
+<p style="font-size: 14px; color: #666;">By The Tidy Home Team · Updated December 14, 2026</p>
+<div style="border-left: 4px solid #BE185D; background: #FDF2F8; padding: 12px 16px; margin: 16px 0;"><p style="margin: 0;">At a glance: Time: 30 to 45 minutes; Cost: $0 to $10 for a brush or canned air if needed; Difficulty: Easy to moderate, ladder work involved; Supplies: step ladder, screwdriver, vacuum with brush attachment, soft brush, dish soap, microfiber cloths, and a flashlight.</p></div>
+<h2>Why a dirty fan matters more in winter</h2>
+<p>Every hot shower fills a small bathroom with water vapor. The U.S. Environmental Protection Agency, in its guidance on mold and moisture in the home, makes the core point plainly: mold growth is controlled by controlling moisture, and running a bathroom fan that vents outdoors, or opening a window, helps keep humidity down. The EPA recommends keeping indoor humidity below 60 percent, ideally between 30 and 50 percent. In a closed-up winter house, a weak fan lets humidity spike after every shower and stay there.</p>
+<p>Dust makes the problem worse in two ways. A clogged grille blocks air at the entrance, and dust caked on fan blades unbalances them, adds noise, and makes the motor work harder. Cleaning restores the fan you already own before you spend money replacing it. The Home Ventilating Institute, the industry group for ventilation products, recommends running the fan during a shower and for at least 20 minutes afterward, which only helps if air can actually move through the grille.</p>
+<h2>Step 1: turn the power off</h2>
+<p>Safety first, every time. Switch the fan off at the wall, then turn off power to the bathroom circuit at the breaker panel if you can identify it. Tape a note on the switch or tell everyone in the house not to flip it while you work. You will be reaching into a housing with a motor and wiring, standing on a ladder, possibly with damp hands nearby. That combination deserves a dead circuit.</p>
+<p>Set up a sturdy step ladder on a dry floor, not in the tub. If the fan is over a tub or shower and you cannot reach it safely from the floor with a ladder, that is a job to hand to a professional rather than a balancing act. Keep water away from the open housing throughout the job.</p>
+<h2>Step 2: remove and wash the grille</h2>
+<p>Most grilles come off one of two ways. Some are held by screws in the corners or center. Others use spring clips: pull the grille down gently, squeeze the two wire springs together, and unhook them from slots in the housing. Support the grille with one hand so it does not drop, and note how the springs sit so reassembly is easy. Some fan-and-light combinations have a lens and bulb; remove the lens and bulb carefully and keep them dry and separate.</p>
+<p>Wash the grille in the sink with warm water and a drop of dish soap, using a soft brush to clear dust from every slot. Rinse and let it dry completely. If the grille is yellowed plastic, cleaning will not restore the color, but it will restore the airflow, which is the point. Replacement grilles typically cost about $10 to $25 if yours is cracked.</p>
+<h2>Step 3: vacuum the housing and blades</h2>
+<p>With the grille off, shine a flashlight into the housing. You will likely see dust on the fan blades, the motor housing, and the edges of the box. Use a vacuum with a brush attachment to pull dust out, holding the nozzle close without forcing it against the blades. A soft paintbrush or old toothbrush loosens stubborn buildup so the vacuum can take it.</p>
+<p>Wipe the blades and housing with a cloth that is barely damp, then dry with a second cloth. Do not spray cleaner or water into the housing, and do not soak anything near the motor or wiring. Turn the blades gently by hand only with the power off, to reach each one. Avoid bending the blades; a bent blade vibrates, rattles, and moves less air. If you see heavy lint packed into the duct opening, vacuum what you can reach without pushing it deeper.</p>
+<h2>Step 4: check the duct and outside vent</h2>
+<p>A clean fan cannot help if the duct is blocked or disconnected. From inside, confirm the duct opening is clear. Outside, find where the fan vents through a wall cap or roof cap and check that the flap opens when the fan runs and closes when it stops. A flap stuck shut with lint, paint, or a bird nest chokes the whole system. Clear lint from the outside cap gently, and make sure the screen, if any, is not clogged.</p>
+<p>One important check: the fan must vent outdoors, not into the attic. The EPA warns against venting bathroom moisture into an attic or wall cavity, where it can condense on cold framing and cause mold and wood damage. If you discover your fan dumps into the attic, cleaning is still worthwhile, but correcting the duct is the real fix and may need a professional.</p>
+<h2>Step 5: reassemble and test</h2>
+<p>Once everything is dry, refit the grille, seating the springs or screws evenly so it sits flat against the ceiling without rattling. Restore power at the breaker, then run the fan. Listen for new rattles, which usually mean a loose grille or a blade touching something. Hold a tissue near the grille; a working fan should pull it flat against the grille and hold it there. That simple test tells you airflow is back.</p>
+<p>Then build the habit that makes the cleaning count: fan on before the shower, and leave it running at least 20 minutes after, per Home Ventilating Institute guidance. A timer switch, typically about $20 to $50 for the switch itself, makes this automatic and is one of the cheapest mold-prevention upgrades in a house.</p>
+<h2>How often to clean it</h2>
+<p>Clean the grille every six months, or sooner if you see dust. Do the deeper housing cleaning once a year. Bathrooms with heavy use, shedding pets, or nearby laundry lint need it more often. If the mirror still fogs heavily and stays fogged long after a shower with a clean fan running, the fan may be undersized, the duct may be long or crushed, or the outside flap may be stuck. The Home Ventilating Institute guideline is about 1 cubic foot per minute of airflow per square foot of bathroom floor area for bathrooms up to 100 square feet, with a minimum of 50 CFM. A fan far below that for your room size will struggle no matter how clean it is.</p>
+<h2>How much it costs</h2>
+<p>Cleaning costs nothing if you own a vacuum, a brush, and dish soap. A replacement grille runs about $10 to $25, a timer switch about $20 to $50, and a new exhaust fan typically about $50 to $200 for the unit, with professional installation costing more depending on duct work. Compared with repainting a moldy ceiling or repairing moisture damage, half an hour with a ladder and a vacuum is the bargain of the winter.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bathroom_ceiling_with_vent.jpg/1280px-Bathroom_ceiling_with_vent.jpg" alt="How to Clean a Bathroom Exhaust Fan" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Tomwsulcer, Public domain, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Cleaning with the power on.</b> A wall switch can be flipped by someone else. Turn off the breaker, and make sure the circuit stays off while you work.</p>
+<p><b>Spraying water or cleaner into the housing.</b> Moisture near the motor and wiring is a safety hazard and can damage the fan. Vacuum first, wipe with a barely damp cloth, and dry everything.</p>
+<p><b>Bending the fan blades.</b> Bent blades vibrate, rattle, and move less air. Clean gently and never pry against a blade.</p>
+<p><b>Ignoring the outside vent flap.</b> A flap stuck shut or clogged with lint blocks airflow no matter how clean the grille is. Check it while you are at it.</p>
+<p><b>Turning the fan off with the shower.</b> Most moisture is still in the air when the water stops. Run the fan at least 20 minutes afterward.</p>
+<h2>Frequently asked questions</h2>
+<p><b>How do I know if my bathroom fan is working well?</b><br />Hold a tissue against the grille with the fan running. It should be pulled flat and held there. Also watch the mirror: it should clear within about 20 minutes after a shower with the fan running.</p>
+<p><b>Can I clean the fan without removing the grille?</b><br />You can vacuum and wipe the grille surface, which helps, but dust inside the housing and on the blades needs the grille off. Removing it is usually a two-minute job with screws or spring clips.</p>
+<p><b>Does a clean fan prevent bathroom mold?</b><br />It helps a great deal by removing moisture, which the EPA identifies as the key to mold control. It does not fix leaks, failed caulk, or existing mold, so clean visible mold on hard surfaces and repair the moisture source too.</p>
+<h2>The bottom line</h2>
+<p>Turn the power off, wash the grille, vacuum the housing and blades, check the outside flap, and test airflow with a tissue. Then run the fan during every shower and for at least 20 minutes after. In a closed-up winter house, that simple routine keeps bathroom moisture moving outside where it belongs, instead of settling into grout, paint, and ceiling corners.</p>
+<h2>Keep reading</h2>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/11/how-to-clean-a-bathroom-so-it-stays-clean-longer.html">How to Clean a Bathroom So It Stays Clean Longer</a></p>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/12/how-to-clean-a-bathtub-and-remove-soap-scum.html">How to Clean a Bathtub and Remove Soap Scum</a></p>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/12/how-to-clean-a-glass-shower-door.html">How to Clean a Glass Shower Door (Soap Scum, Hard Water, and Streaks)</a></p>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/12/how-to-clean-a-shower-curtain-and-liner.html">How to Clean a Shower Curtain and Liner (Mold, Mildew, and Soap Scum)</a></p>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/12/how-to-clean-tile-grout-bathrooms-kitchens.html">How to Clean Tile Grout in Bathrooms and Kitchens (and Keep It White)</a></p>
+<p><a href="https://thetidyhomeusa.blogspot.com/2026/11/how-to-clean-air-ducts-and-vents-yourself-and-when-to-call-a-pro.html">How to Clean Air Ducts and Vents Yourself (and When to Call a Pro)</a></p>
+----- END HTML POST 03 -----
