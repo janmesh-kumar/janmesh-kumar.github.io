@@ -1,0 +1,85 @@
+POST 01 — LIVE immediately
+Title: Chicken and Dumplings From Scratch: The December Comfort Classic
+Labels: Chicken and Dumplings, Comfort Food, December Dinners
+Slug: chicken-and-dumplings-from-scratch-december-comfort
+Search description: Chicken and dumplings from scratch: tender chicken, carrots, and fluffy drop dumplings simmered in a creamy broth. A December comfort classic for $14.
+HTML body (paste verbatim):
+<p>Some December dinners are about showing off. Chicken and dumplings is the opposite: a big pot of tender chicken, sweet carrots, and soft, pillowy dumplings bobbing in a creamy, peppery broth, made for the night everybody comes in cold and tired and wants dinner to feel like a hug. It costs about $14 to feed six people, it uses one pot, and the dumplings — the part that scares beginners — are just spoonfuls of biscuit dough dropped onto simmering broth. No rolling, no cutting, no special equipment. If you can make pancake batter, you can make this.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ChickenDumplings.jpg/1280px-ChickenDumplings.jpg" alt="Chicken and Dumplings From Scratch: The December Comfort Classic" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Jonathunder, CC BY-SA 3.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 6; Prep: 25 minutes; Cook: about 55 minutes; Total: about 1 hour 20 minutes; Difficulty: Easy to moderate; Cost: about $13 to $16 for the pot, about $2.35 per serving; Equipment: one large Dutch oven or heavy pot with a lid; Make ahead: the stew base keeps 2 days in the fridge, but cook the dumplings fresh.</p>
+<h2>Why This Pot Owns December</h2>
+<p>Chicken and dumplings sits in that sweet spot between soup and stew, which is exactly where December eating wants to be. It is hearty enough to be the whole dinner, gentle enough for kids and grandparents at the same table, and forgiving about timing — the pot can sit on the lowest heat while people find their seats.</p>
+<p>There are two great dumpling traditions in the United States: the fluffy drop dumplings of the South and Midwest, and the flat, noodle-like dumplings rolled and cut in parts of the South. This recipe uses drop dumplings because they are the most beginner-proof — mix, spoon, cover, steam — and because they drink up the broth as they cook, turning each one into a soft, savory little pillow.</p>
+<h2>What You Need</h2>
+<p>For the stew:</p>
+<ul>
+<li>2 1/2 pounds bone-in, skin-on chicken thighs (about 6 thighs), or a 3 1/2-pound whole chicken cut into pieces</li>
+<li>2 tablespoons butter or neutral oil</li>
+<li>1 large yellow onion, diced</li>
+<li>3 carrots, peeled and cut into 1/2-inch coins</li>
+<li>3 celery stalks, sliced</li>
+<li>3 garlic cloves, minced</li>
+<li>1/3 cup all-purpose flour</li>
+<li>6 cups low-sodium chicken broth</li>
+<li>1 cup whole milk or half-and-half</li>
+<li>1 teaspoon dried thyme</li>
+<li>2 bay leaves</li>
+<li>1 1/2 teaspoons kosher salt, plus more to taste</li>
+<li>1/2 teaspoon black pepper</li>
+<li>1 cup frozen peas</li>
+<li>2 tablespoons chopped fresh parsley</li>
+</ul>
+<p>For the dumplings:</p>
+<ul>
+<li>2 cups all-purpose flour</li>
+<li>1 tablespoon baking powder</li>
+<li>1 teaspoon kosher salt</li>
+<li>1/2 teaspoon black pepper</li>
+<li>2 tablespoons chopped fresh parsley or chives (optional)</li>
+<li>3/4 cup whole milk</li>
+<li>3 tablespoons melted butter</li>
+</ul>
+<p>Bone-in thighs are the budget hero here: a family pack usually runs $5 to $7, the vegetables about $3, and the pantry items a few dollars more, landing the whole pot around $13 to $16. Thighs also stay juicy through a long simmer in a way chicken breast simply does not. If breasts are what you have, use them, but add them later and watch the clock, as noted below. Fresh baking powder matters: if yours has been open since last Christmas, the dumplings will be dense.</p>
+<h2>How to Make It</h2>
+<h3>Brown the chicken</h3>
+<p>Pat the chicken dry and season it with salt and pepper. Warm the butter in a large Dutch oven over medium-high heat and brown the thighs skin-side down for about 6 minutes, until the skin is deep golden, then flip and cook 3 minutes more. You are not cooking them through — you are building the browned bits on the bottom of the pot that will flavor the whole stew. Move the chicken to a plate. Pour off all but about 2 tablespoons of fat.</p>
+<h3>Build the stew base</h3>
+<p>In the same pot, cook the onion, carrots, and celery with a pinch of salt for about 6 minutes, scraping up the browned bits as the vegetables release their moisture. Add the garlic for 30 seconds. Sprinkle the flour over everything and stir for 1 minute; this cooks off the raw flour taste and gives the broth its gentle body. Slowly pour in the broth, stirring as you go so no lumps form, then add the thyme, bay leaves, salt, and pepper.</p>
+<h3>Simmer the chicken</h3>
+<p>Return the chicken and any juices to the pot, bring it to a gentle simmer, cover, and cook on low for 25 to 30 minutes, until the chicken is tender. The USDA safe minimum internal temperature for poultry is 165°F, and thighs simmered this long will be well past it, which is what makes them shred so easily. Lift the chicken out, discard the skin and bones, and shred the meat into bite-size pieces with two forks. Return the meat to the pot, stir in the milk and peas, and bring everything back to a bare simmer. Taste now — the broth should be well seasoned and a touch peppery, because the dumplings will mellow it.</p>
+<h3>Mix and drop the dumplings</h3>
+<p>Whisk the flour, baking powder, salt, pepper, and herbs in a bowl. Stir in the milk and melted butter just until no dry flour remains; the dough will be shaggy and sticky, and overmixing makes tough dumplings, so stop early. Working quickly, drop heaping tablespoonfuls of dough onto the surface of the simmering stew, spacing them so they have room to puff — you should get about 12 dumplings. They will look crowded; that is fine.</p>
+<h3>Steam, covered, and do not peek</h3>
+<p>Cover the pot with a tight lid, turn the heat to low, and cook for 15 minutes without lifting the lid. This is the rule that makes or breaks the dish: the dumplings cook in trapped steam, and every peek lets that steam escape and can leave them gummy. At 15 minutes, lift the lid and check one dumpling with a toothpick or knife — it should come out clean, with no wet dough in the center. Scatter the parsley over the top and serve straight from the pot, making sure every bowl gets chicken, vegetables, broth, and at least two dumplings.</p>
+<h2>Make It Ahead, Store It, Reheat It</h2>
+<p>The stew base — everything except the dumplings — is an excellent make-ahead: cook it through the shredding step, cool it, and refrigerate up to 2 days. When you are ready, bring it back to a simmer, add the milk and peas, and drop fresh dumplings. Finished leftovers keep 3 to 4 days in the refrigerator, in line with USDA guidance for cooked poultry dishes, though the dumplings will soften as they sit and drink up broth; a splash of broth or milk when reheating loosens things back up. Reheat leftovers until steaming hot throughout — the USDA puts reheating leftovers at 165°F. Do not leave the pot sitting out for more than 2 hours; that two-hour rule is the USDA line for perishable food at room temperature, and a warm December kitchen counts. Freeze the stew base without dumplings for up to 3 months.</p>
+<h2>Make It Your Own</h2>
+<p>Use leftover roast chicken or turkey: skip the browning, build the stew with extra broth, and stir in about 4 cups of shredded cooked meat just before the dumplings go on — a perfect use for the last of a holiday bird. For a richer, more old-fashioned broth, swap the milk for half-and-half or stir in 1/4 cup of heavy cream at the end. If you like a little heat, add 1/2 teaspoon of cayenne or a few shakes of hot sauce to the stew. And if your people are flat-dumpling loyalists, roll biscuit dough to 1/4 inch, cut it into strips, and simmer the strips 10 minutes instead — same pot, different childhood.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mmm..._chicken_dumplings_%287867591472%29.jpg/1280px-Mmm..._chicken_dumplings_%287867591472%29.jpg" alt="Chicken and Dumplings From Scratch: The December Comfort Classic" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: jeffreyw, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Peeking at the dumplings.</b> Lifting the lid during the 15-minute steam is the number one cause of dense, gummy dumplings. Set a timer and walk away.</p>
+<p><b>Boiling instead of simmering.</b> A hard boil breaks the dumplings apart and toughens the chicken. The surface should barely tremble, with an occasional bubble.</p>
+<p><b>Overmixing the dough.</b> Stir just until the flour disappears. A few lumps are fine; a smooth, worked dough makes chewy dumplings.</p>
+<p><b>Using chicken breast for the whole simmer.</b> Breast meat dries out over 30 minutes. If you must use it, poach it separately, shred it, and add it back right before the dumplings.</p>
+<p><b>Underseasoning the broth.</b> Dumplings are mild by design, so the stew underneath has to carry the flavor. Taste and adjust salt and pepper before the dough goes on, not after.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I use a rotisserie chicken?</b><br>Yes, and it makes this a 40-minute dinner. Build the stew base, use the full 6 cups of broth plus an extra cup to make up for the missing bones, and stir in the shredded rotisserie meat before dropping the dumplings. The flavor is a little lighter but still very good.</p>
+<p><b>Why are my dumplings raw in the middle?</b><br>Usually the lid was lifted, the simmer was too low to make steam, or the dumplings were dropped too large. Keep them to heaping tablespoonfuls, keep the broth at a steady gentle simmer, and give them the full covered 15 minutes. If one tests wet, cover and steam 3 to 5 minutes more.</p>
+<p><b>Can I make this in a slow cooker?</b><br>Cook the stew base on low for 5 to 6 hours, shred the chicken, then turn the cooker to high, stir in the milk and peas, drop the dumplings, and cook covered for 45 to 60 minutes. Do not lift the lid during that hour, for the same steam reason as on the stove.</p>
+<h2>The bottom line</h2>
+<p>Chicken and dumplings is December cooking at its most generous: browned thighs, a flour-thickened broth with carrots and celery, and a dozen fluffy dumplings steamed right on top, all from one pot for about $14. Respect the two rules — gentle simmer, lid stays on — and the dish takes care of itself. Put it on the table in the pot and hand everyone a deep bowl.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/chicken-pot-pie-from-scratch-creamy-flaky.html">Chicken Pot Pie From Scratch: Creamy, Flaky, and Worth the Hour</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-butternut-squash-soup-winter.html">Creamy Butternut Squash Soup: The Winter Soup Everyone Asks For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/christmas-morning-biscuits-and-sausage-gravy.html">Christmas Morning Biscuits and Sausage Gravy: The Southern Breakfast Worth Waking Up For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/how-to-make-turkey-stock-from-carcass.html">How to Make Turkey Stock From the Carcass (and What to Cook With It)</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/leftover-turkey-pot-pie-from-scratch.html">Leftover Turkey Pot Pie: The Best Thing to Make With What&#x27;s Left</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-mashed-potatoes-that-stay-hot.html">Creamy Mashed Potatoes That Stay Hot Until Dinner Is Served</a></p>
