@@ -1,0 +1,419 @@
+BROWSER TASK — Publish 5 posts on The Cozy Kitchen (everydaykitchenusa.blogspot.com, blog ID 3817846032100874293) in Blogger, in order 01 to 05. You are signed in to Google/Blogger in this browser.
+
+For each post:
+- Create new post, switch the editor to HTML view FIRST, then paste the exact HTML body given below verbatim (do not rewrite, shorten, or summarize).
+- Set the title exactly as given. Verify the body appears exactly once (count the opening sentence / "Keep reading" heading); Blogger sometimes duplicates a paste — if duplicated, Undo once (Ctrl+Z) and re-verify.
+- Set labels as ONE comma-separated string + Enter, then verify they saved.
+- Set the custom permalink to the FULL slug exactly as given (Blogger auto-shortens) and verify it stuck before publishing.
+- Set the search description exactly as given.
+- Posts 01 (slot A) and 02 (slot B): publish LIVE immediately.
+- Post 03 (slot C): schedule 14 Dec 2026 16:30 IST. Post 04 (slot D): 17:30 IST. Post 05 (slot E): 18:30 IST.
+- Scheduling: FIRST check the schedule picker's displayed clock and confirm what timezone it shows; enter the equivalent of the IST time in whatever clock the picker shows. Set TIME before DATE; date 14 Dec 2026. NEVER schedule in the past — if a scheduled time has already passed when you reach that post, publish it LIVE instead and report that. After scheduling, verify it shows "Scheduled" in the dashboard and do NOT open or Update it again.
+- CAP RULE: if Blogger shows "Unable to create new post" on any post, wait 60 seconds and retry that same post once. If it fails again, STOP creating further posts and report exactly which posts succeeded, which post failed, and the time. Do not keep retrying.
+- Report per post: live/scheduled, exact URL, dashboard counts (All/Published/Scheduled/Draft) after each, and any problem encountered.
+
+
+======================================================================
+POST 01 — LIVE immediately
+Title: Chicken and Dumplings From Scratch: The December Comfort Classic
+Labels: Chicken and Dumplings, Comfort Food, December Dinners
+Slug: chicken-and-dumplings-from-scratch-december-comfort
+Search description: Chicken and dumplings from scratch: tender chicken, carrots, and fluffy drop dumplings simmered in a creamy broth. A December comfort classic for $14.
+HTML body (paste verbatim):
+<p>Some December dinners are about showing off. Chicken and dumplings is the opposite: a big pot of tender chicken, sweet carrots, and soft, pillowy dumplings bobbing in a creamy, peppery broth, made for the night everybody comes in cold and tired and wants dinner to feel like a hug. It costs about $14 to feed six people, it uses one pot, and the dumplings — the part that scares beginners — are just spoonfuls of biscuit dough dropped onto simmering broth. No rolling, no cutting, no special equipment. If you can make pancake batter, you can make this.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/ChickenDumplings.jpg/1280px-ChickenDumplings.jpg" alt="Chicken and Dumplings From Scratch: The December Comfort Classic" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Jonathunder, CC BY-SA 3.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 6; Prep: 25 minutes; Cook: about 55 minutes; Total: about 1 hour 20 minutes; Difficulty: Easy to moderate; Cost: about $13 to $16 for the pot, about $2.35 per serving; Equipment: one large Dutch oven or heavy pot with a lid; Make ahead: the stew base keeps 2 days in the fridge, but cook the dumplings fresh.</p>
+<h2>Why This Pot Owns December</h2>
+<p>Chicken and dumplings sits in that sweet spot between soup and stew, which is exactly where December eating wants to be. It is hearty enough to be the whole dinner, gentle enough for kids and grandparents at the same table, and forgiving about timing — the pot can sit on the lowest heat while people find their seats.</p>
+<p>There are two great dumpling traditions in the United States: the fluffy drop dumplings of the South and Midwest, and the flat, noodle-like dumplings rolled and cut in parts of the South. This recipe uses drop dumplings because they are the most beginner-proof — mix, spoon, cover, steam — and because they drink up the broth as they cook, turning each one into a soft, savory little pillow.</p>
+<h2>What You Need</h2>
+<p>For the stew:</p>
+<ul>
+<li>2 1/2 pounds bone-in, skin-on chicken thighs (about 6 thighs), or a 3 1/2-pound whole chicken cut into pieces</li>
+<li>2 tablespoons butter or neutral oil</li>
+<li>1 large yellow onion, diced</li>
+<li>3 carrots, peeled and cut into 1/2-inch coins</li>
+<li>3 celery stalks, sliced</li>
+<li>3 garlic cloves, minced</li>
+<li>1/3 cup all-purpose flour</li>
+<li>6 cups low-sodium chicken broth</li>
+<li>1 cup whole milk or half-and-half</li>
+<li>1 teaspoon dried thyme</li>
+<li>2 bay leaves</li>
+<li>1 1/2 teaspoons kosher salt, plus more to taste</li>
+<li>1/2 teaspoon black pepper</li>
+<li>1 cup frozen peas</li>
+<li>2 tablespoons chopped fresh parsley</li>
+</ul>
+<p>For the dumplings:</p>
+<ul>
+<li>2 cups all-purpose flour</li>
+<li>1 tablespoon baking powder</li>
+<li>1 teaspoon kosher salt</li>
+<li>1/2 teaspoon black pepper</li>
+<li>2 tablespoons chopped fresh parsley or chives (optional)</li>
+<li>3/4 cup whole milk</li>
+<li>3 tablespoons melted butter</li>
+</ul>
+<p>Bone-in thighs are the budget hero here: a family pack usually runs $5 to $7, the vegetables about $3, and the pantry items a few dollars more, landing the whole pot around $13 to $16. Thighs also stay juicy through a long simmer in a way chicken breast simply does not. If breasts are what you have, use them, but add them later and watch the clock, as noted below. Fresh baking powder matters: if yours has been open since last Christmas, the dumplings will be dense.</p>
+<h2>How to Make It</h2>
+<h3>Brown the chicken</h3>
+<p>Pat the chicken dry and season it with salt and pepper. Warm the butter in a large Dutch oven over medium-high heat and brown the thighs skin-side down for about 6 minutes, until the skin is deep golden, then flip and cook 3 minutes more. You are not cooking them through — you are building the browned bits on the bottom of the pot that will flavor the whole stew. Move the chicken to a plate. Pour off all but about 2 tablespoons of fat.</p>
+<h3>Build the stew base</h3>
+<p>In the same pot, cook the onion, carrots, and celery with a pinch of salt for about 6 minutes, scraping up the browned bits as the vegetables release their moisture. Add the garlic for 30 seconds. Sprinkle the flour over everything and stir for 1 minute; this cooks off the raw flour taste and gives the broth its gentle body. Slowly pour in the broth, stirring as you go so no lumps form, then add the thyme, bay leaves, salt, and pepper.</p>
+<h3>Simmer the chicken</h3>
+<p>Return the chicken and any juices to the pot, bring it to a gentle simmer, cover, and cook on low for 25 to 30 minutes, until the chicken is tender. The USDA safe minimum internal temperature for poultry is 165°F, and thighs simmered this long will be well past it, which is what makes them shred so easily. Lift the chicken out, discard the skin and bones, and shred the meat into bite-size pieces with two forks. Return the meat to the pot, stir in the milk and peas, and bring everything back to a bare simmer. Taste now — the broth should be well seasoned and a touch peppery, because the dumplings will mellow it.</p>
+<h3>Mix and drop the dumplings</h3>
+<p>Whisk the flour, baking powder, salt, pepper, and herbs in a bowl. Stir in the milk and melted butter just until no dry flour remains; the dough will be shaggy and sticky, and overmixing makes tough dumplings, so stop early. Working quickly, drop heaping tablespoonfuls of dough onto the surface of the simmering stew, spacing them so they have room to puff — you should get about 12 dumplings. They will look crowded; that is fine.</p>
+<h3>Steam, covered, and do not peek</h3>
+<p>Cover the pot with a tight lid, turn the heat to low, and cook for 15 minutes without lifting the lid. This is the rule that makes or breaks the dish: the dumplings cook in trapped steam, and every peek lets that steam escape and can leave them gummy. At 15 minutes, lift the lid and check one dumpling with a toothpick or knife — it should come out clean, with no wet dough in the center. Scatter the parsley over the top and serve straight from the pot, making sure every bowl gets chicken, vegetables, broth, and at least two dumplings.</p>
+<h2>Make It Ahead, Store It, Reheat It</h2>
+<p>The stew base — everything except the dumplings — is an excellent make-ahead: cook it through the shredding step, cool it, and refrigerate up to 2 days. When you are ready, bring it back to a simmer, add the milk and peas, and drop fresh dumplings. Finished leftovers keep 3 to 4 days in the refrigerator, in line with USDA guidance for cooked poultry dishes, though the dumplings will soften as they sit and drink up broth; a splash of broth or milk when reheating loosens things back up. Reheat leftovers until steaming hot throughout — the USDA puts reheating leftovers at 165°F. Do not leave the pot sitting out for more than 2 hours; that two-hour rule is the USDA line for perishable food at room temperature, and a warm December kitchen counts. Freeze the stew base without dumplings for up to 3 months.</p>
+<h2>Make It Your Own</h2>
+<p>Use leftover roast chicken or turkey: skip the browning, build the stew with extra broth, and stir in about 4 cups of shredded cooked meat just before the dumplings go on — a perfect use for the last of a holiday bird. For a richer, more old-fashioned broth, swap the milk for half-and-half or stir in 1/4 cup of heavy cream at the end. If you like a little heat, add 1/2 teaspoon of cayenne or a few shakes of hot sauce to the stew. And if your people are flat-dumpling loyalists, roll biscuit dough to 1/4 inch, cut it into strips, and simmer the strips 10 minutes instead — same pot, different childhood.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mmm..._chicken_dumplings_%287867591472%29.jpg/1280px-Mmm..._chicken_dumplings_%287867591472%29.jpg" alt="Chicken and Dumplings From Scratch: The December Comfort Classic" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: jeffreyw, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Peeking at the dumplings.</b> Lifting the lid during the 15-minute steam is the number one cause of dense, gummy dumplings. Set a timer and walk away.</p>
+<p><b>Boiling instead of simmering.</b> A hard boil breaks the dumplings apart and toughens the chicken. The surface should barely tremble, with an occasional bubble.</p>
+<p><b>Overmixing the dough.</b> Stir just until the flour disappears. A few lumps are fine; a smooth, worked dough makes chewy dumplings.</p>
+<p><b>Using chicken breast for the whole simmer.</b> Breast meat dries out over 30 minutes. If you must use it, poach it separately, shred it, and add it back right before the dumplings.</p>
+<p><b>Underseasoning the broth.</b> Dumplings are mild by design, so the stew underneath has to carry the flavor. Taste and adjust salt and pepper before the dough goes on, not after.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I use a rotisserie chicken?</b><br>Yes, and it makes this a 40-minute dinner. Build the stew base, use the full 6 cups of broth plus an extra cup to make up for the missing bones, and stir in the shredded rotisserie meat before dropping the dumplings. The flavor is a little lighter but still very good.</p>
+<p><b>Why are my dumplings raw in the middle?</b><br>Usually the lid was lifted, the simmer was too low to make steam, or the dumplings were dropped too large. Keep them to heaping tablespoonfuls, keep the broth at a steady gentle simmer, and give them the full covered 15 minutes. If one tests wet, cover and steam 3 to 5 minutes more.</p>
+<p><b>Can I make this in a slow cooker?</b><br>Cook the stew base on low for 5 to 6 hours, shred the chicken, then turn the cooker to high, stir in the milk and peas, drop the dumplings, and cook covered for 45 to 60 minutes. Do not lift the lid during that hour, for the same steam reason as on the stove.</p>
+<h2>The bottom line</h2>
+<p>Chicken and dumplings is December cooking at its most generous: browned thighs, a flour-thickened broth with carrots and celery, and a dozen fluffy dumplings steamed right on top, all from one pot for about $14. Respect the two rules — gentle simmer, lid stays on — and the dish takes care of itself. Put it on the table in the pot and hand everyone a deep bowl.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/chicken-pot-pie-from-scratch-creamy-flaky.html">Chicken Pot Pie From Scratch: Creamy, Flaky, and Worth the Hour</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-butternut-squash-soup-winter.html">Creamy Butternut Squash Soup: The Winter Soup Everyone Asks For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/christmas-morning-biscuits-and-sausage-gravy.html">Christmas Morning Biscuits and Sausage Gravy: The Southern Breakfast Worth Waking Up For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/how-to-make-turkey-stock-from-carcass.html">How to Make Turkey Stock From the Carcass (and What to Cook With It)</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/leftover-turkey-pot-pie-from-scratch.html">Leftover Turkey Pot Pie: The Best Thing to Make With What&#x27;s Left</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-mashed-potatoes-that-stay-hot.html">Creamy Mashed Potatoes That Stay Hot Until Dinner Is Served</a></p>
+
+
+======================================================================
+POST 02 — LIVE immediately
+Title: Eggnog Cheesecake With Gingersnap Crust: The Christmas Make-Ahead
+Labels: Eggnog Cheesecake, Christmas Desserts, Make-Ahead Baking
+Slug: eggnog-cheesecake-gingersnap-crust-christmas
+Search description: Eggnog cheesecake with a gingersnap crust: creamy, spiced, and baked a day ahead for Christmas. Slices clean, feeds 12, and costs about $16 to make.
+HTML body (paste verbatim):
+<p>Every Christmas table has the pie, the cookies, and the one dessert somebody talks about on the drive home. Eggnog cheesecake is built to be that dessert: a tall, creamy cheesecake spiced with nutmeg and cinnamon, sitting on a crunchy gingersnap crust, with just enough eggnog richness that it tastes like the holidays without tasting like a carton. The best part for the cook is the schedule. Cheesecake must be made a day ahead — it needs an overnight chill to set and slice cleanly — which means on Christmas Day your only job is to cut it and accept compliments. It feeds 12 for about $16.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Eggnog_cheesecake_with_gingersnap_crust_and_pomegranate_glaze_%2815975218580%29.jpg/1280px-Eggnog_cheesecake_with_gingersnap_crust_and_pomegranate_glaze_%2815975218580%29.jpg" alt="Eggnog Cheesecake With Gingersnap Crust: The Christmas Make-Ahead" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: transcendancing, CC BY-SA 2.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 12; Prep: 30 minutes; Bake: 55 to 65 minutes at 325°F, plus 1 hour cooling in the oven; Chill: at least 6 hours, overnight is best; Total: about 2 hours active, plus chilling; Difficulty: Moderate; Cost: about $15 to $18, about $1.35 per slice; Equipment: one 9-inch springform pan, a roasting pan for the water bath, foil.</p>
+<h2>Why Eggnog and Cheesecake Belong Together</h2>
+<p>Eggnog is already a custard in a glass — milk, cream, eggs, sugar, nutmeg — so folding it into a cheesecake batter is less an experiment than a homecoming. The eggnog brings warmth and spice, the cream cheese brings tang and structure, and a gingersnap crust ties it to the cookie tray. If your family drinks eggnog every December, this cake tastes instantly familiar; if they do not, it still reads as a beautifully spiced vanilla cheesecake, which is a fine thing to be.</p>
+<p>It is also the most forgiving showpiece on the Christmas dessert table. The water bath and slow cooling in this recipe are the two insurance policies against cracks, and even if a crack appears, a spoonful of whipped cream and a dusting of nutmeg turn it into a design choice. Unlike a layer cake, there is no frosting, no stacking, and no last-minute assembly — everything happens the day before, when the kitchen is calm.</p>
+<h2>What You Need</h2>
+<p>For the crust:</p>
+<ul>
+<li>2 cups gingersnap cookie crumbs (about 8 ounces of cookies)</li>
+<li>2 tablespoons brown sugar</li>
+<li>1/2 teaspoon ground cinnamon</li>
+<li>6 tablespoons butter, melted</li>
+<li>Pinch of salt</li>
+</ul>
+<p>For the filling:</p>
+<ul>
+<li>4 packages (8 ounces each) cream cheese, at room temperature</li>
+<li>1 cup granulated sugar</li>
+<li>3 tablespoons all-purpose flour</li>
+<li>1 teaspoon ground nutmeg, freshly grated if you have it</li>
+<li>1/2 teaspoon ground cinnamon</li>
+<li>1/4 teaspoon salt</li>
+<li>1 cup eggnog (store-bought is fine), at room temperature</li>
+<li>1/2 cup sour cream, at room temperature</li>
+<li>2 teaspoons vanilla extract</li>
+<li>1 tablespoon dark rum or bourbon (optional)</li>
+<li>4 large eggs, at room temperature</li>
+</ul>
+<p>For serving (optional):</p>
+<ul>
+<li>Lightly sweetened whipped cream</li>
+<li>Extra nutmeg for dusting</li>
+<li>Pomegranate seeds for color</li>
+</ul>
+<p>Four blocks of cream cheese run about $6 to $8 depending on the store brand, eggnog about $3 for a quart you will also drink from, and gingersnaps about $3, which puts the cake around $15 to $18 — reasonable for a dessert that serves 12 and replaces both a pie and a cake. Room-temperature ingredients are not a suggestion here. Cold cream cheese beats into lumps that never fully smooth out, and cold eggs can make the batter curdle-looking and bake unevenly. Set everything on the counter 1 to 2 hours before you start. Full-fat cream cheese only; the reduced-fat kind sets soft and weeps.</p>
+<h2>How to Make It</h2>
+<h3>Make and bake the crust</h3>
+<p>Heat the oven to 325°F. Stir the gingersnap crumbs, brown sugar, cinnamon, salt, and melted butter until the mixture looks like wet sand. Press it firmly into the bottom and about 1 inch up the sides of a 9-inch springform pan — the flat bottom of a measuring cup is the best tool for this. Bake 10 minutes, until it smells toasty, then set it aside. A pre-baked crust stays crisp under the filling instead of going soft.</p>
+<h3>Wrap the pan and set up the water bath</h3>
+<p>Wrap the outside of the springform pan in two layers of heavy foil, bringing the foil well up the sides. This keeps water from seeping into the crust. Set the wrapped pan inside a roasting pan; you will add hot water to the roasting pan once the cheesecake is in the oven. The water bath keeps the edges from overbaking before the center sets, which is the main defense against cracks and a rubbery rim.</p>
+<h3>Beat the filling gently</h3>
+<p>Beat the cream cheese on medium speed until completely smooth, about 2 minutes, scraping the bowl once. Add the sugar, flour, nutmeg, cinnamon, and salt and beat just until combined. Beat in the eggnog, sour cream, vanilla, and rum if using. Add the eggs one at a time on low speed, mixing only until each yolk disappears. From here on, low and slow is the whole game: whipping air into the batter makes the cake puff, then fall and crack. The finished batter should pour like thick pancake batter.</p>
+<h3>Bake low and slow</h3>
+<p>Pour the filling over the crust and smooth the top. Put the roasting pan in the oven and carefully pour in hot water to come about 1 inch up the sides of the springform pan. Bake at 325°F for 55 to 65 minutes. The cake is done when the edges are set and slightly puffed and the center 2 to 3 inches still jiggle like gelatin when you nudge the pan. It will finish setting as it cools; baking until the center looks firm is how cheesecakes dry out and crack.</p>
+<h3>Cool slowly, then chill overnight</h3>
+<p>Turn the oven off, crack the door open with a wooden spoon, and leave the cheesecake inside for 1 hour. This slow cool-down prevents the sudden temperature drop that splits the top. Then move the pan to a rack for 30 minutes, cover, and refrigerate at least 6 hours, ideally overnight. Run a thin knife around the edge before releasing the springform ring. For clean slices, dip a long knife in hot water and wipe it between cuts — it is a small step that makes every slice look bakery-made.</p>
+<h2>Make It Ahead, Store It, Freeze It</h2>
+<p>This cake is designed for the Christmas schedule: bake it on December 23 or 24, chill it overnight, and serve it over the next several days. It keeps well in the refrigerator for up to 5 days, covered; the USDA guidance for cheesecake and other perishable desserts is to keep them refrigerated at or below 40°F and not leave them at room temperature for more than 2 hours, which matters on a buffet table where dessert sits out while people graze. If the cake will be out longer than that, set the plate over a tray of ice or return it to the fridge between servings. Cheesecake also freezes beautifully: freeze the whole cake or individual slices, well wrapped, for up to 1 month, and thaw overnight in the refrigerator.</p>
+<h2>Make It Your Own</h2>
+<p>Skip the rum for a family-friendly cake, or swap it for 1 teaspoon of rum extract. A bourbon version with an extra pinch of cinnamon leans warmer and more adult. If gingersnaps are sold out — it happens every December — graham crackers with 1 teaspoon of ground ginger and a pinch of cloves make a close cousin. For a topping with real Christmas color, scatter pomegranate seeds over the whipped cream; the tart pop against the rich filling is excellent. And if you have homemade eggnog on hand, use it here, provided it is a cooked or pasteurized version, since the batter&#x27;s eggs are the only ones that get baked.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Eggnog_cheesecake_with_gingersnap_crust_and_pomegranate_glaze_%2816161788732%29.jpg/1280px-Eggnog_cheesecake_with_gingersnap_crust_and_pomegranate_glaze_%2816161788732%29.jpg" alt="Eggnog Cheesecake With Gingersnap Crust: The Christmas Make-Ahead" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: transcendancing, CC BY-SA 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Cold ingredients.</b> Lumpy batter and uneven baking. Give the cream cheese, eggs, eggnog, and sour cream a full hour or two on the counter.</p>
+<p><b>Overbeating after the eggs go in.</b> Air in the batter means puffing, falling, and cracking. Low speed, just until combined.</p>
+<p><b>Skipping the water bath.</b> Without it, the edges overbake and the top is far more likely to split. It takes two minutes to set up.</p>
+<p><b>Baking until the center looks done.</b> A firm-looking center in the oven becomes a dry, cracked cake on the table. Pull it while the middle still jiggles.</p>
+<p><b>Rushing the chill.</b> A cheesecake cut after 2 hours slices ragged and tastes unfinished. Overnight is when the texture and spice settle into themselves.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I use low-fat eggnog or cream cheese?</b><br>You can, but the cake will set softer and taste flatter. December is not the month for that trade; if you want lighter slices, cut them thinner and serve with fresh fruit.</p>
+<p><b>My cheesecake cracked. Is it ruined?</b><br>Not at all. Cracks are cosmetic. Cover the top with whipped cream, dust with nutmeg, and scatter pomegranate seeds, and nobody will know — this is exactly how bakeries handle it.</p>
+<p><b>How far ahead can I really make it?</b><br>Two days ahead is ideal, and it keeps up to 5 days refrigerated. For a Christmas Day serving, baking on the 23rd means the flavor has fully married and your oven is free for everything else.</p>
+<h2>The bottom line</h2>
+<p>Eggnog cheesecake on a gingersnap crust is the Christmas dessert that works for the cook as hard as it works for the guests: spiced, creamy, sliceable, and finished a full day before you need it. Keep the ingredients at room temperature, respect the water bath and the jiggle test, and chill it overnight. About $16 feeds 12 people, and the last slice — eaten standing at the fridge on December 26 — might be the best one.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/homemade-eggnog-safe-creamy-better-than-carton.html">Homemade Eggnog: Safe, Creamy, and Better Than the Carton</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/christmas-trifle-make-ahead-dessert.html">Christmas Trifle: The Make-Ahead Dessert That Steals the Show</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/buche-de-noel-yule-log-cake-recipe.html">Bûche de Noël (Yule Log Cake): The Christmas Showstopper You Can Actually Make</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/classic-pecan-pie-make-ahead-thanksgiving-dessert.html">Classic Pecan Pie: The Make-Ahead Thanksgiving Dessert That Never Fails</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/gingerbread-cookies-hold-shape-taste-like-christmas.html">Gingerbread Cookies That Hold Their Shape (and Taste Like Christmas)</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/apple-pie-from-scratch-flaky-crust.html">Apple Pie From Scratch: A Flaky Crust and a Filling That Holds Together</a></p>
+
+
+======================================================================
+POST 03 — SCHEDULED 16:30 IST 14 Dec 2026
+Title: Classic Beef Chili for a December Crowd: The Long, Gentle Simmer
+Labels: Beef Chili, December Dinners, Crowd Recipes
+Slug: classic-beef-chili-december-crowd
+Search description: Classic beef chili for a December crowd: ground beef, kidney beans, and a long, gentle simmer. Feeds 8 for about $16, with toppings everyone loves.
+HTML body (paste verbatim):
+<p>December has a particular kind of evening: the tree is up, people are drifting in and out, nobody knows exactly when dinner is, and the cook wants one pot that can wait for everybody. Classic beef chili is that pot. Ground beef browned hard, onions and peppers softened in the drippings, tomatoes and kidney beans, and a spice blend that blooms in the fat before any liquid goes in — then a long, gentle simmer that turns a list of pantry staples into something that tastes like it took all day, because in the best sense, it kind of did. It feeds eight people for about $16, it improves overnight, and the toppings bar means every bowl is exactly the way its owner likes it.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bowl_of_chili_%281%29.jpg/1280px-Bowl_of_chili_%281%29.jpg" alt="Classic Beef Chili for a December Crowd: The Long, Gentle Simmer" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Renee Comet (Photographer), Public domain, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 8; Prep: 20 minutes; Cook: about 1 hour 30 minutes, mostly hands-off simmering; Total: about 1 hour 50 minutes; Difficulty: Easy; Cost: about $15 to $18 for the pot, about $2 per serving; Equipment: one large Dutch oven or heavy pot; Make ahead: tastes better on day two; keeps 4 days in the fridge and freezes for 3 months.</p>
+<h2>Why Chili Is December&#x27;s Smartest Crowd Dinner</h2>
+<p>Chili solves the December hosting problem better than almost anything else. It holds at serving temperature without drying out, it scales by simply using a bigger pot, and it asks nothing of the cook during the last hour, which is when guests actually need attention. Beans and tomatoes stretch two pounds of beef across eight generous bowls, and the leftovers are a feature: chili over a baked potato, on hot dogs, or with a fried egg the morning after.</p>
+<p>A note on the beans, because chili people have opinions: this is the classic American home version, with kidney beans, which is what most of the country grew up eating and what a December crowd expects. Texas-style chili con carne skips the beans and uses cubed beef; it is a wonderful dish and a different one. If your crowd includes a Texan, serve the beans on the side and keep the peace.</p>
+<h2>What You Need</h2>
+<ul>
+<li>2 pounds ground beef, 80 or 85 percent lean</li>
+<li>1 tablespoon neutral oil, if needed</li>
+<li>1 large yellow onion, diced</li>
+<li>1 green bell pepper, diced</li>
+<li>4 garlic cloves, minced</li>
+<li>3 tablespoons chili powder</li>
+<li>1 tablespoon ground cumin</li>
+<li>2 teaspoons smoked paprika</li>
+<li>1 teaspoon dried oregano</li>
+<li>1/2 teaspoon cayenne pepper, plus more to taste</li>
+<li>2 tablespoons tomato paste</li>
+<li>1 can (28 ounces) crushed tomatoes</li>
+<li>1 can (14.5 ounces) diced tomatoes, with their juices</li>
+<li>2 cans (15 ounces each) kidney beans, drained and rinsed</li>
+<li>1 1/2 cups beef broth or water</li>
+<li>1 tablespoon brown sugar</li>
+<li>1 tablespoon apple cider vinegar or lime juice</li>
+<li>2 teaspoons kosher salt, plus more to taste</li>
+<li>1/2 teaspoon black pepper</li>
+</ul>
+<p>For serving: shredded cheddar, sour cream, sliced green onions, pickled or fresh jalapeños, hot sauce, and cornbread or tortilla chips.</p>
+<p>Two pounds of ground beef at $5 to $6 a pound is the main cost, about $11, with the canned goods and produce adding roughly $5, for a pot around $15 to $18. The 80 or 85 percent lean grind matters: very lean beef makes a dry, crumbly chili, while the fat in a regular grind carries the spices and gives the finished pot its body. You will drain the excess, so the result is rich, not greasy. Chili powder blends vary in heat, so taste yours first.</p>
+<h2>How to Make It</h2>
+<h3>Brown the beef properly</h3>
+<p>Heat a large Dutch oven over medium-high heat. Add the beef in a single layer as much as the pot allows and let it sit undisturbed for 4 to 5 minutes before breaking it up. That undisturbed time is what creates the deep brown crust that flavors the whole pot; beef that is stirred constantly steams in its own juices and stays gray. Break it into crumbles and cook until no pink remains, about 8 minutes total. Ground beef should reach 160°F, the USDA safe minimum internal temperature for ground meats, which thorough browning easily achieves. Drain off all but about 2 tablespoons of fat.</p>
+<h3>Soften the vegetables and bloom the spices</h3>
+<p>Add the onion and bell pepper to the pot with a pinch of salt and cook about 6 minutes, until softened and sweet. Add the garlic, chili powder, cumin, smoked paprika, oregano, and cayenne and stir constantly for 1 minute. This step — blooming the spices in hot fat — is the difference between chili that tastes layered and chili that tastes like tomato soup with powder stirred in. Stir in the tomato paste and cook 1 minute more, until it darkens slightly.</p>
+<h3>Build the pot</h3>
+<p>Pour in the crushed and diced tomatoes, the broth, the brown sugar, salt, and pepper, scraping the bottom of the pot as you stir. Return the beef if you removed it, bring everything to a boil, then turn the heat down to the lowest simmer. A chili should blip lazily, not boil; hard boiling toughens the beef and can scorch the tomato sugars on the bottom.</p>
+<h3>Simmer low and slow</h3>
+<p>Cover with the lid slightly ajar and simmer for 1 hour, stirring every 15 minutes or so. Add the kidney beans for the last 30 minutes — canned beans are already cooked, and a full hour in the pot turns them mushy and splits their skins. The chili is done when it has thickened enough that a spoon dragged across the bottom leaves a brief trail, and the surface shows a little glossy fat at the edges. If it is thinner than you like, simmer uncovered for 15 minutes more; if it is too thick, stir in broth a splash at a time.</p>
+<h3>Finish and serve</h3>
+<p>Stir in the vinegar or lime juice at the very end. That small hit of acid wakes up a long-simmered pot in a way salt cannot, and it is the step most home recipes skip. Taste and adjust salt, cayenne, and sugar — you are balancing heat, salt, acid, and a whisper of sweetness. Serve in deep bowls with the toppings set out family-style, and put cornbread or chips within everyone&#x27;s reach.</p>
+<h2>Make It Ahead, Store It, Freeze It</h2>
+<p>Chili is the rare dish that is genuinely better the next day, as the spices settle into the beef and beans, so making it a day ahead for a gathering is a strategy, not a compromise. Cool it promptly and refrigerate; it keeps 3 to 4 days, matching USDA guidance for cooked meat dishes. Reheat it gently on the stove until it is steaming hot throughout — the USDA puts reheating leftovers at 165°F — adding a splash of water if it has thickened in the fridge. For a party, a slow cooker on the warm setting holds chili well, but watch the clock: perishable food should not sit at room temperature for more than 2 hours, per the USDA two-hour rule, and a cooker that has dropped below 140°F is no longer holding food safely. Freeze chili in portions for up to 3 months; thaw overnight in the refrigerator.</p>
+<h2>Make It Your Own</h2>
+<p>Swap half the beef for ground pork or Italian sausage for a richer pot, or use ground turkey with an extra tablespoon of oil and a teaspoon more chili powder. Black beans or pinto beans work in place of kidney beans, or use one can of each. A cup of frozen corn stirred in with the beans adds sweetness and color that kids love. For a smokier, darker chili, add a chopped chipotle pepper in adobo sauce with the spices and cut the cayenne.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chili_con_carne_%284431800858%29.jpg/1280px-Chili_con_carne_%284431800858%29.jpg" alt="Classic Beef Chili for a December Crowd: The Long, Gentle Simmer" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: cyclonebill from Copenhagen, Denmark, CC BY-SA 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Steaming the beef instead of browning it.</b> Crowding and constant stirring give you gray meat and a flat pot. Brown in a single layer, undisturbed, and drain the excess fat after.</p>
+<p><b>Adding the spices with the liquid.</b> Dry spices stirred into tomatoes taste dusty. Bloom them in the hot fat with the vegetables for a full minute first.</p>
+<p><b>Boiling instead of simmering.</b> A rolling boil makes the beef tough and risks scorching. Keep it at the gentlest blip, lid ajar.</p>
+<p><b>Putting the beans in at the start.</b> Canned beans need only 30 minutes. Longer and they split, shed their skins, and turn the pot starchy.</p>
+<p><b>Skipping the acid at the end.</b> Without the vinegar or lime, long-simmered chili tastes heavy and one-note. One tablespoon changes the whole bowl.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I make this in a slow cooker?</b><br>Yes. Brown the beef and soften the vegetables with the spices on the stove first — that step is where the flavor comes from — then transfer everything except the beans to the slow cooker and cook on low for 6 to 8 hours. Add the beans for the last hour and finish with the vinegar.</p>
+<p><b>How do I make it milder or hotter?</b><br>For milder chili, cut the cayenne entirely and check that your chili powder is a mild blend; the toppings bar lets heat-seekers add jalapeños and hot sauce. For hotter, add cayenne 1/4 teaspoon at a time near the end, tasting as you go, because the heat builds as it sits.</p>
+<p><b>What should I serve with it for a crowd?</b><br>Cornbread is the classic partner, with a simple green salad or coleslaw for freshness. Set out cheddar, sour cream, green onions, jalapeños, and hot sauce, and let people build their own bowl — it is half the fun and takes the pressure off seasoning the pot for everyone.</p>
+<h2>The bottom line</h2>
+<p>Classic beef chili earns its December place: beef browned hard, spices bloomed in fat, tomatoes and beans simmered low for an hour, and a splash of vinegar at the end to lift it all. About $16 feeds eight people, the pot waits patiently for stragglers, and tomorrow&#x27;s leftovers are already planned. Make it once this month and it will become the dinner your crowd asks for by name.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/slow-cooker-grape-jelly-meatballs-christmas.html">Slow Cooker Grape Jelly Meatballs: The 3-Ingredient Christmas Appetizer Everyone Asks About</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/homemade-chex-mix-christmas-party-snack.html">Homemade Chex Mix for Christmas: The Big-Batch Party Snack That Beats the Bag</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/christmas-eve-lasagna-make-ahead-feeds-a-crowd.html">Christmas Eve Lasagna: The Make-Ahead Main That Feeds a Crowd</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/hot-spinach-artichoke-dip-christmas-party.html">Hot Spinach Artichoke Dip for Christmas: Creamy, Cheesy, and Gone in Minutes</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/deviled-eggs-christmas-new-years-eve.html">Deviled Eggs for Christmas and New Year&#x27;s Eve: Creamy, Tangy, and Gone in Minutes</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/black-eyed-peas-and-collard-greens-new-years-day.html">Black-Eyed Peas and Collard Greens for New Year&#x27;s Day: The Lucky Plate</a></p>
+
+
+======================================================================
+POST 04 — SCHEDULED 17:30 IST 14 Dec 2026
+Title: Broccoli Cheddar Soup From Scratch: Better Than the Bread Bowl
+Labels: Broccoli Cheddar Soup, Winter Soups, Comfort Food
+Slug: broccoli-cheddar-soup-from-scratch
+Search description: Broccoli cheddar soup from scratch: sharp cheddar, tender broccoli, and a creamy base in 40 minutes. Better than the bread bowl version, for about $9.
+HTML body (paste verbatim):
+<p>There is a specific December craving that only broccoli cheddar soup answers: something hot, creamy, and cheesy, with enough vegetable in it that you can call it dinner with a straight face. The cafe bread-bowl version made this soup famous, but the homemade one is better in every way that matters — sharper cheddar, broccoli that still tastes like broccoli, a base that is creamy without being gluey, and no soggy bread collapsing into the bowl halfway through. It takes about 40 minutes, costs roughly $9 for six bowls, and turns a bag of broccoli florets and a block of cheddar into the kind of lunch that makes a gray day feel handled.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Brocoli_and_cheddar_soup_with_focaccia.jpg/1280px-Brocoli_and_cheddar_soup_with_focaccia.jpg" alt="Broccoli Cheddar Soup From Scratch: Better Than the Bread Bowl" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Ken Hawkins from SC, USA, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 6; Prep: 15 minutes; Cook: about 25 minutes; Total: about 40 minutes; Difficulty: Easy; Cost: about $8 to $10 for the pot, about $1.50 per bowl; Equipment: one large pot or Dutch oven, a box grater; Make ahead: keeps 3 days in the fridge; reheat gently and do not boil.</p>
+<h2>Why the Homemade Version Wins</h2>
+<p>Most disappointing broccoli cheddar soups fail in one of two directions: thin and watery with cheese floating in it, or so thick with flour that it eats like paste. The balance comes from a proper roux — butter and flour cooked together — plus milk added gradually, and cheese melted in off the heat at the very end. Get those three things right and the soup is silky, coats the spoon, and tastes first of cheddar, then of broccoli, which is the correct order.</p>
+<p>The other quiet advantage of making it at home is control over the broccoli itself. Cafe soups often cook it to olive-drab mush. Here, the florets simmer just until tender and stay green, and a quick partial blend — a few pulses, not a puree — gives you a soup that is creamy and chunky at the same time. If someone at your table claims not to like broccoli, this is the bowl that has converted more skeptics than any other.</p>
+<h2>What You Need</h2>
+<ul>
+<li>4 tablespoons butter</li>
+<li>1 medium yellow onion, finely diced</li>
+<li>2 carrots, peeled and finely diced or grated</li>
+<li>2 garlic cloves, minced</li>
+<li>1/4 cup all-purpose flour</li>
+<li>3 cups low-sodium chicken or vegetable broth</li>
+<li>2 cups whole milk</li>
+<li>1 cup half-and-half (or more milk)</li>
+<li>5 cups broccoli florets, cut small (about 1 1/4 pounds), plus the peeled, diced stems if you like</li>
+<li>1 teaspoon Dijon mustard</li>
+<li>1/2 teaspoon smoked paprika (optional)</li>
+<li>1/4 teaspoon ground nutmeg</li>
+<li>1 teaspoon kosher salt, plus more to taste</li>
+<li>1/2 teaspoon black pepper</li>
+<li>8 ounces sharp cheddar cheese, shredded from a block (about 2 cups), plus extra for serving</li>
+</ul>
+<p>A block of sharp cheddar runs about $3, broccoli about $3, and the dairy and pantry items a few dollars more, landing the pot around $8 to $10. Shredding the cheese yourself is the one step not to skip: pre-shredded cheese is coated with anti-caking starches that keep it from melting smoothly, and it can turn the soup grainy. Sharp or extra-sharp cheddar is worth it, because mild cheddar disappears into the milk. Whole milk plus half-and-half gives the right richness; skim milk makes a thin soup no amount of cheese quite rescues.</p>
+<h2>How to Make It</h2>
+<h3>Soften the vegetables</h3>
+<p>Melt the butter in a large pot over medium heat. Add the onion and carrots with a pinch of salt and cook about 6 minutes, until soft and sweet but not browned. The carrots are not filler — their sweetness balances the sharp cheese, and their color makes the soup look as good as it tastes. Add the garlic for 30 seconds.</p>
+<h3>Make the roux</h3>
+<p>Sprinkle the flour over the vegetables and stir constantly for 1 to 2 minutes. The mixture will look like wet sand and smell faintly nutty. This cooks out the raw flour taste and sets up the soup&#x27;s body. Do not rush it, and do not let it brown — you want a pale roux for a pale, creamy soup.</p>
+<h3>Add the liquids gradually</h3>
+<p>Pour in the broth a splash at a time at first, stirring well after each addition, then add the rest in a slow stream. Gradual addition is what keeps the roux from forming lumps. Stir in the milk and half-and-half, the mustard, paprika, nutmeg, salt, and pepper, and bring the pot to a gentle simmer, stirring often. Milk-based soups scorch on the bottom if left alone over high heat, so keep the heat moderate and give it a stir whenever you pass the stove.</p>
+<h3>Simmer the broccoli</h3>
+<p>Add the broccoli and simmer gently for 8 to 10 minutes, until the florets are tender but still bright green. Small florets matter here — big ones cook unevenly and make awkward spoonfuls. If you are using the stems, peel them first and dice them small; they add real broccoli flavor and keep good food out of the trash.</p>
+<h3>Blend a little, then add the cheese off the heat</h3>
+<p>For the cafe-style texture, blend about a third of the soup — an immersion blender pulsed a few times right in the pot is easiest — leaving plenty of florets whole. Then take the pot off the heat and stir in the shredded cheddar a handful at a time, letting each handful melt before adding the next. Cheese added to boiling soup can seize and turn grainy or stringy; off the heat, in the hot-but-not-boiling base, it melts into silk. Taste and adjust salt and pepper — cheddar varies in saltiness, so the final seasoning is yours to call. Serve with extra cheddar on top and good bread for dunking.</p>
+<h2>Make It Ahead, Store It, Reheat It</h2>
+<p>Broccoli cheddar soup keeps well for up to 3 days in the refrigerator, in line with USDA guidance for cooked dishes and dairy-based soups, stored at or below 40°F. It will thicken as it sits; loosen it with a splash of milk when reheating. Reheat gently over low heat, stirring often, until steaming hot throughout — the USDA puts reheating leftovers at 165°F — and do not let it boil, or the cheese can separate and the texture turns grainy. Freezing is possible but not ideal: dairy soups often come back a little grainy after thawing. If you do freeze it, blend it briefly after reheating to bring the texture back together. And as with any perishable dish, do not leave the pot at room temperature for more than 2 hours.</p>
+<h2>Make It Your Own</h2>
+<p>Stir in a cup of diced cooked chicken or ham at the end to turn it into a heartier main. A handful of cauliflower florets alongside the broccoli stretches the pot and softens the flavor for picky eaters. For a little heat, add 1/4 teaspoon of cayenne or a few shakes of hot sauce — cheddar loves both. Swap half the cheddar for Gruyère or Monterey Jack for a different melt, or add 1/4 cup of grated Parmesan for extra savoriness. To serve it cafe-style, ladle it into hollowed-out sourdough rolls; just toast the inside of the bread bowls first so they hold up. A grilled cheese sandwich cut into strips for dunking is, frankly, the correct December move.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Broccoli_and_cheddar_soup_-_Pausa_Cafe%2C_Dunelm_Shoreham_2026-01-13.jpg/1280px-Broccoli_and_cheddar_soup_-_Pausa_Cafe%2C_Dunelm_Shoreham_2026-01-13.jpg" alt="Broccoli Cheddar Soup From Scratch: Better Than the Bread Bowl" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Andy Li, CC0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Using pre-shredded cheese.</b> The anti-caking coating prevents a smooth melt and can make the soup grainy. Shred a block; it takes two minutes.</p>
+<p><b>Boiling after the cheese goes in.</b> Boiling splits the cheese into strings and grease. Off the heat, handful by handful, is the whole technique.</p>
+<p><b>Overcooking the broccoli.</b> Ten minutes past tender and it turns drab and sulfurous. Bright green and just tender is the target.</p>
+<p><b>Skimping on the roux time.</b> Raw flour tastes like paste. Give the butter-flour mixture its full 1 to 2 minutes before any liquid goes in.</p>
+<p><b>Adding all the liquid at once.</b> That is how lumps happen. Splash, stir, splash, stir, then stream the rest.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I make it vegetarian?</b><br>Easily — use vegetable broth instead of chicken broth and everything else stays the same. The cheddar and mustard carry plenty of flavor, so nobody will miss the chicken broth.</p>
+<p><b>Why did my soup turn grainy?</b><br>Almost always one of three things: pre-shredded cheese, cheese added to boiling soup, or reheating it at a boil. Shred from a block, melt off the heat, and reheat gently, and the texture stays silky.</p>
+<p><b>Can I use frozen broccoli?</b><br>Yes. Add it straight from frozen and simmer a few minutes less, since it is already blanched. The color will be a touch duller than fresh, but the soup is still very good — a smart pantry move in December.</p>
+<h2>The bottom line</h2>
+<p>Broccoli cheddar soup from scratch is 40 minutes and about $9 standing between you and a better bowl than the cafe sells: a pale roux, milk added gradually, broccoli kept green, and sharp cheddar melted in off the heat. Make a pot on a cold Sunday, eat it with bread for dunking, and keep the leftovers for the lunches that December keeps demanding. This is comfort food that also happens to be full of broccoli, and there is no better bargain than that.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-butternut-squash-soup-winter.html">Creamy Butternut Squash Soup: The Winter Soup Everyone Asks For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/classic-baked-mac-and-cheese-creamy-crispy-top.html">Classic Baked Mac and Cheese: Creamy Inside, Crispy on Top</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/cheesy-hash-brown-casserole-christmas-brunch.html">Cheesy Hash Brown Casserole for Christmas Brunch: Crispy Top, Creamy Middle</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/classic-green-bean-casserole-christmas.html">Classic Green Bean Casserole for Christmas Dinner: The Side That Disappears First</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-mashed-potatoes-that-stay-hot.html">Creamy Mashed Potatoes That Stay Hot Until Dinner Is Served</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/honey-glazed-roasted-carrots-christmas.html">Honey-Glazed Roasted Carrots: The Christmas Side That Steals the Show</a></p>
+
+
+======================================================================
+POST 05 — SCHEDULED 18:30 IST 14 Dec 2026
+Title: Homemade Caramel Popcorn for Christmas: Crisp Clusters, Gift-Ready
+Labels: Caramel Popcorn, Christmas Gifts, Holiday Snacks
+Slug: homemade-caramel-popcorn-christmas-gift
+Search description: Homemade caramel popcorn for Christmas: crisp, buttery clusters baked low and slow. One batch fills six gift bags for about $6. No thermometer needed.
+HTML body (paste verbatim):
+<p>Homemade caramel popcorn is the Christmas gift that costs almost nothing and gets eaten before the wrapping paper is in the trash. A big bowl of popped corn, a five-minute caramel made from butter, brown sugar, and corn syrup, then a slow bake in a low oven that turns sticky coating into crisp, shattering clusters — that is the whole project. One batch fills about six gift bags for roughly $6, which works out to about a dollar a gift, and it keeps for two weeks, so you can make it on a quiet afternoon and hand it out all month. No candy thermometer, no special pan, and no standing over a pot of molten sugar wondering if you have ruined it. This is the forgiving version, and it is genuinely better than the tin.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Caramel_Popcorn_%2832402585090%29.jpg/1280px-Caramel_Popcorn_%2832402585090%29.jpg" alt="Homemade Caramel Popcorn for Christmas: Crisp Clusters, Gift-Ready" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Steven Miller, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Makes: about 16 cups, enough for 6 gift bags or one very happy movie night; Prep: 15 minutes; Bake: 45 minutes at 250°F, stirring every 15 minutes; Total: about 1 hour 15 minutes, plus cooling; Difficulty: Easy; Cost: about $5 to $7 per batch, about $1 per gift bag; Equipment: one very large bowl or roasting pan, two rimmed baking sheets, parchment paper; Make ahead: keeps up to 2 weeks airtight at room temperature.</p>
+<h2>Why the Low, Slow Bake Is the Whole Trick</h2>
+<p>Most caramel popcorn recipes that disappoint share the same problem: the caramel is poured on, the popcorn cools, and the coating stays sticky, chewy, or welded to your teeth. The fix is the oven. Baking the coated popcorn at 250°F for 45 minutes, with a stir every 15 minutes, dries the caramel into a crisp shell and toasts it just enough to deepen the flavor. It is the same principle behind the famous holiday tins, and it is almost impossible to mess up — the low temperature means nothing scorches while you wrap presents in the next room.</p>
+<p>The other thing this recipe gets right is salt. A full teaspoon of kosher salt in the caramel, plus a light sprinkle over the trays, keeps the sweetness in check and makes people reach for another handful. Sweet-salty is why the bowl empties; plain sweet is why it does not.</p>
+<h2>What You Need</h2>
+<ul>
+<li>16 cups plain popped popcorn (about 2/3 cup unpopped kernels), unpopped kernels removed</li>
+<li>1 cup (2 sticks) butter</li>
+<li>2 cups packed brown sugar</li>
+<li>1/2 cup light corn syrup</li>
+<li>1 teaspoon kosher salt, plus more for sprinkling</li>
+<li>1 teaspoon vanilla extract</li>
+<li>1/2 teaspoon baking soda</li>
+<li>Optional: 1 1/2 cups salted peanuts, pecans, or pretzel pieces</li>
+</ul>
+<p>Popcorn kernels are one of the great budget ingredients — a bag that makes many batches costs about $2 — and butter and brown sugar add a few dollars more, for a batch around $5 to $7. The corn syrup is doing real work here: it keeps the caramel from crystallizing into graininess and helps it set crisp instead of sticky. If you do not keep corn syrup, honey or golden syrup can stand in, with a slightly softer set and a flavor of their own. Use plain popcorn, not butter-flavored microwave bags; the extra coatings fight the caramel. Air-popped or stovetop-popped in a little oil both work beautifully.</p>
+<h2>How to Make It</h2>
+<h3>Pop the corn and set up</h3>
+<p>Heat the oven to 250°F and line two rimmed baking sheets with parchment paper. Put the popped popcorn in the largest bowl you own — a big roasting pan works even better — and pick out any unpopped kernels, which are nobody&#x27;s favorite surprise in a gift bag. If you are adding nuts or pretzels, toss them in now. Warm popcorn takes the caramel more evenly than cold, so popping it fresh is worth it.</p>
+<h3>Make the caramel</h3>
+<p>In a medium saucepan over medium heat, melt the butter, then stir in the brown sugar, corn syrup, and salt. Bring it to a boil, stirring, then let it boil gently without stirring for 4 minutes. It will foam and darken slightly. You do not need a thermometer; four minutes of gentle boiling at this ratio reliably gets the caramel where it needs to go, and the oven finish forgives small variations. Take the pan off the heat and stir in the vanilla and baking soda. It will foam up impressively — the baking soda aerates the caramel so it sets light and crisp instead of hard — so use a pan with room to spare.</p>
+<h3>Coat the popcorn</h3>
+<p>Pour the hot caramel over the popcorn in a slow stream, tossing with two large spoons or heatproof spatulas as you go. Work quickly but gently; you want every piece glossed, not crushed. It will look like too much caramel at first and then, suddenly, exactly right. Spread the coated popcorn in even layers on the two prepared baking sheets and sprinkle lightly with extra salt.</p>
+<h3>Bake low and slow, stirring</h3>
+<p>Bake at 250°F for 45 minutes, stirring well every 15 minutes and swapping the pans&#x27; positions halfway if your oven runs uneven. Each stir redistributes the caramel and exposes new surfaces to dry. The popcorn is done when the coating looks matte instead of wet and a piece cooled for a minute on the counter crunches cleanly. It crisps further as it cools, so do not chase total crispness in the oven or you will overshoot into dark and bitter.</p>
+<h3>Cool, break into clusters, and pack</h3>
+<p>Let the pans cool completely, about 30 minutes, then break the popcorn into clusters with your hands. Pack it into cellophane bags, jars, or tins with a ribbon and a tag, and you have a gift that looks like it came from a specialty shop. Taste one cluster first. For quality control. Then another, because the first one was small.</p>
+<h2>Storage, Shipping, and Shelf Life</h2>
+<p>Caramel popcorn keeps up to 2 weeks in an airtight container at room temperature, which makes it ideal for making ahead and for shipping — pack it snugly so the clusters do not shatter in transit, and include a note with the date it was made. Humidity is the enemy: on a damp day, or in a container that is not truly sealed, the coating can turn tacky. If that happens, spread it on a baking sheet and re-crisp it at 250°F for 10 minutes, then cool completely before resealing. Do not refrigerate it; the fridge adds moisture and softens the shell. For longer keeping, freeze it airtight for up to 2 months and let it come to room temperature, still sealed, before opening.</p>
+<h2>Make It Your Own</h2>
+<p>Add salted peanuts for the classic ballpark-style mix, or pecans for a more Christmas-leaning batch. A teaspoon of cinnamon stirred into the caramel makes it taste like the holidays in a bag. For a chocolate version, drizzle melted dark or white chocolate over the cooled clusters and let it set before packing. Peppermint lovers can scatter crushed candy canes over the warm trays right out of the oven. And for a sweet-spicy adult batch, add 1/4 teaspoon of cayenne and an extra pinch of salt to the caramel — it disappears faster than the plain kind at every party.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Caramel_Corn_at_Karamell-K%C3%BCche.jpg/1280px-Caramel_Corn_at_Karamell-K%C3%BCche.jpg" alt="Homemade Caramel Popcorn for Christmas: Crisp Clusters, Gift-Ready" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: U+1F360, CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Skipping the oven bake.</b> Poured-on caramel that never bakes stays sticky and chewy. The 45 minutes at 250°F is what makes it crisp; there is no shortcut.</p>
+<p><b>Not stirring during the bake.</b> Unstirred pans dry unevenly, with scorched edges and soggy middles. Every 15 minutes, both pans, no exceptions.</p>
+<p><b>Leaving unpopped kernels in.</b> One hard kernel can crack a tooth and ruin the gift. Shake the bowl and pick them out before the caramel goes on.</p>
+<p><b>Packing it while warm.</b> Warm popcorn sealed in a bag steams itself soft. Cool it completely — a full 30 minutes — before it goes into any container.</p>
+<p><b>Under-salting.</b> Without enough salt, caramel popcorn is one-note sweet. The teaspoon in the caramel plus the sprinkle on top is the flavor.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I use microwave popcorn?</b><br>Plain, unsalted microwave popcorn works in a pinch, but avoid butter-flavored kinds, which make the coating greasy and odd-tasting. Stovetop or air-popped gives the cleanest result and costs pennies.</p>
+<p><b>Why is my caramel grainy?</b><br>Graininess means the sugar crystallized, usually from stirring during the boil or skipping the corn syrup. Boil the 4 minutes without stirring, keep the corn syrup in, and the caramel stays smooth.</p>
+<p><b>How far ahead can I make it for gifts?</b><br>Up to 2 weeks ahead, stored airtight at room temperature. Make a double batch in early December — two pans at a time, twice — and your neighbor, teacher, and mail-carrier gifts are done for about $12 total.</p>
+<h2>The bottom line</h2>
+<p>Homemade caramel popcorn is December generosity at its most practical: a $6 batch, a five-minute caramel, and a slow 45-minute bake that turns sticky coating into crisp, salty-sweet clusters. Pack it in bags with ribbon and it becomes six gifts; keep it in a tin and it becomes the bowl everyone drifts toward all month. Either way, make more than you think you need. The cook&#x27;s share has a way of vanishing first.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/christmas-crack-saltine-toffee-recipe.html">Christmas Crack: The Saltine Toffee Everyone Asks For at Christmas</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/classic-peanut-brittle-christmas-candy.html">Classic Peanut Brittle: The Christmas Candy That Snaps, Not Sticks</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/peppermint-bark-christmas-candy-recipe.html">Peppermint Bark: The 4-Ingredient Christmas Candy Everyone Asks For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/homemade-chex-mix-christmas-party-snack.html">Homemade Chex Mix for Christmas: The Big-Batch Party Snack That Beats the Bag</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/how-to-store-christmas-cookies-how-long-they-last.html">How to Store Christmas Cookies (and How Long They Last)</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/how-to-host-a-christmas-cookie-exchange.html">How to Host a Christmas Cookie Exchange (and What It Costs)</a></p>
+
