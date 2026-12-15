@@ -1,0 +1,58 @@
+POST B — slot B — LIVE immediately
+Title: How to Save Money on Firewood This Winter: 10 Ways to Burn for Less
+Labels: Heating, Winter, Saving Money
+Slug: how-to-save-money-on-firewood-this-winter-10-ways-to-burn-for-less
+Search description: Save money on firewood this winter: buy a true cord, choose dense hardwood, burn seasoned wood under 20 percent moisture, and stack it to stay dry.
+HTML body (paste verbatim):
+<p>Firewood looks simple: a pile of logs, a price, and a warm house. In practice, two households can pay the same amount and get very different amounts of heat, because species, moisture, and honest measure matter more than the size of the pile. A cord of dense, seasoned hardwood can hold roughly twice the heat of a cord of light softwood, and wet wood wastes part of its heat boiling off water. Here are ten ways to pay for heat instead of paying for water, air, and short measure.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stacked_firewood_ready_for_winter_in_a_rustic_outdoor_setting.jpg/1280px-Stacked_firewood_ready_for_winter_in_a_rustic_outdoor_setting.jpg" alt="How to Save Money on Firewood This Winter: 10 Ways to Burn for Less" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<p>By The Savvy Saver Team · Updated December 15, 2026</p>
+<div style="border: 2px solid #166534; background: #F0FDF4; padding: 12px 16px; margin: 16px 0;">
+<p><b>What you could save:</b> Suppose seasoned hardwood costs $300 a cord in your area and you burn three cords, or $900. If a third of that wood is wet or light species giving far less heat, you may need a fourth cord to stay warm. Buying dry, dense wood in a true measure can avoid that extra $300 cord altogether.</p>
+</div>
+<h2>1. Know what a cord actually is</h2>
+<p>A full cord is a stacked pile 4 feet high, 4 feet deep, and 8 feet long, which is 128 cubic feet including the air between logs. Terms like face cord, rack, rick, and truckload describe much smaller amounts, often a third of a cord or less, but they are sometimes priced as if they were more. Before comparing prices, ask every seller the same question: how many cubic feet, stacked, am I getting? Converting every offer to price per full cord is the fastest way to spot a bad deal.</p>
+<h2>2. Buy dense hardwood for serious heat</h2>
+<p>Heat lives in weight. Extension firewood tables put seasoned hickory and oak at roughly 24 to 28 million BTU per cord, while pine and spruce sit closer to 14 to 16 million. That means a cord of oak can deliver close to twice the heat of a cord of pine, so pine is only a bargain if it costs close to half as much. For overnight burns and primary heating, oak, hickory, maple, beech, and ash are usually the best value. Save softwood for kindling and quick shoulder-season fires.</p>
+<h2>3. Insist on seasoned wood under 20 percent moisture</h2>
+<p>The EPA&#x27;s Burn Wise guidance is to burn wood below 20 percent moisture, and for good reason: energy spent boiling water out of a wet log is energy that never warms the room, and wet wood smokes and builds creosote. Seasoned wood is lighter, sounds hollow when two pieces are knocked together, and shows cracks at the ends. A basic moisture meter costs roughly $20 to $30 and settles arguments; test a freshly split face, not the weathered outside. If a seller cannot say when the wood was cut and split, assume it is not ready.</p>
+<h2>4. Buy early, or buy green on purpose</h2>
+<p>The most expensive firewood is the load bought during the first cold snap, when every seller is busy and prices climb. Buying in late winter or spring, when demand is low, usually brings better prices and first choice of species. If you have storage space, buying green wood a year ahead at a lower price and seasoning it yourself is cheaper still, provided you stack it properly and truly wait. The saving comes from patience and storage, two things many buyers skip and pay for later.</p>
+<h2>5. Compare sellers by delivered, stacked volume</h2>
+<p>A cheap price can hide delivery fees, stacking fees, and a loose-thrown pile that looks bigger than it is. A loose load settles into far less stacked volume, so agree in advance whether the price includes delivery and stacking, and measure the stack when it arrives: height times length times depth, divided by 128, gives cords. Photograph the stack with a tape measure in frame. Honest sellers expect this; sellers who resist measuring are telling you something useful before you hand over cash.</p>
+<h2>6. Split and stack it so it stays dry</h2>
+<p>Wood seasons and stays dry when it is split, stacked off the ground, and covered on top with the sides open to the wind. Pallets, rails, or a simple rack keep ground moisture out, and a tarp or sheet of metal over the top sheds rain without trapping humidity the way a fully wrapped pile does. Stack rows with small gaps, keep the pile in a sunny, breezy spot, and bring only a few days of wood indoors at a time. Dry storage protects the heat you already paid for.</p>
+<h2>7. Burn smaller, hotter fires</h2>
+<p>A stove stuffed full and damped down to smolder wastes wood, smokes, and coats the chimney. Smaller, hotter fires with dry wood burn more completely and deliver more of the wood&#x27;s heat to the room. Load modestly, let the fire establish, and add a few splits at a time rather than packing the box. Modern EPA-certified stoves are designed to burn this way, and they reward it with longer, cleaner heat from the same pile. If your fires constantly hiss and steam, the wood is too wet, whatever the seller claimed.</p>
+<h2>8. Match log length to your stove</h2>
+<p>Logs that are too long get burned at an angle, waste space, or end up cut again at your expense, while very short pieces burn up quickly. Measure your firebox and order wood a couple of inches shorter than its depth, commonly 16 inches for many stoves. Uniform length also stacks tighter, which makes measuring your cord easier and storage neater. If you split your own, a simple length guide on the saw or splitting area keeps every piece consistent without extra effort.</p>
+<h2>9. Use free and cheap wood carefully</h2>
+<p>Storm cleanup, tree services, and neighbors removing a tree can be sources of free or cheap logs, and municipal wood lots sometimes give away rounds. The catch is labor and timing: you may need to cut, split, haul, and season it for a year before it heats anything. Never burn treated lumber, painted wood, or trash, which can release harmful chemicals and damage a stove. Free wood is a real saving only when you have the tools, space, and patience to process it safely.</p>
+<h2>10. Keep the stove and chimney maintained</h2>
+<p>A clean chimney and a sound stove turn more of each log into room heat. Creosote buildup is both a fire risk and a sign of wasted fuel, and worn door gaskets let excess air rush in and burn wood too fast. Have the chimney inspected and swept as recommended, check gaskets with the dollar-bill test, and empty ash before it chokes airflow. Maintenance costs far less than an extra cord, and it protects the house that the fire is meant to warm.</p>
+<h2>A simple midwinter woodpile check</h2>
+<p>Once a month, walk the stack with fresh eyes. Count roughly how many cords remain, check that the top cover is still shedding water, and pull any pieces that have rolled into damp ground back onto the rack. Bring the driest, densest splits to the front for the coldest weeks, and keep lighter wood for milder days and kindling. If the pile is shrinking faster than expected, that is useful information now, while you can still order at normal prices or turn the thermostat strategy around, rather than during a cold snap when every seller is booked. A ten-minute check keeps January from becoming an emergency purchase.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ready_for_Winter.jpg/1280px-Ready_for_Winter.jpg" alt="How to Save Money on Firewood This Winter: 10 Ways to Burn for Less" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Brassknocker, CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p>First, paying cord prices for a face cord or an unmeasured truckload. Second, buying by pile size instead of species and moisture, and ending up with light, wet wood. Third, waiting for the first freeze, when prices and wait times are highest. Fourth, stacking wood on bare ground or wrapping it tightly in a tarp so it stays damp. Fifth, smoldering oversized loads instead of burning smaller, hotter fires. And sixth, skipping chimney maintenance while wondering why the house never quite gets warm.</p>
+<h2>Frequently asked questions</h2>
+<p><b>How much heat is in a cord of firewood?</b><br />It depends on species and moisture. Seasoned hardwood such as oak or hickory holds roughly 24 to 28 million BTU per cord, while pine and spruce are closer to 14 to 16 million, based on university extension firewood tables.</p>
+<p><b>How can I tell if firewood is seasoned?</b><br />It feels lighter, shows end cracks, sounds hollow when pieces are knocked together, and reads below 20 percent on a moisture meter pressed into a freshly split face, which matches EPA Burn Wise guidance.</p>
+<p><b>Is a face cord the same as a cord?</b><br />No. A face cord is a stack 4 feet high and 8 feet long but only one log deep, often about a third of a full cord. Always convert offers to stacked cubic feet before comparing prices.</p>
+<p>Measure the stack, choose dense species, and burn wood that is truly dry. Do those three things and the same winter warmth can come from fewer cords, which is the whole point of buying firewood carefully.</p>
+<p>This post is general information about buying and burning firewood, not financial advice. Follow your stove manufacturer&#x27;s instructions and local fire codes, and have your chimney inspected by a qualified professional.</p>
+<h2>Keep reading</h2>
+<p><a href="https://thesavvysaverusa.blogspot.com/2026/11/how-to-save-on-your-heating-bill-this-winter.html">How to Save on Your Heating Bill This Winter: 12 Ways That Actually Work</a></p>
+<p><a href="https://thesavvysaverusa.blogspot.com/2026/11/how-to-lower-your-electric-bill-15-ways-that-work.html">How to Lower Your Electric Bill: 15 Ways That Work, Starting This Winter</a></p>
+<p><a href="https://thesavvysaverusa.blogspot.com/2026/12/how-to-save-money-on-snow-removal-this-winter-10-ways-to-pay-less.html">How to Save Money on Snow Removal This Winter: 10 Ways to Pay Less</a></p>
+<p><a href="https://thesavvysaverusa.blogspot.com/2026/12/how-to-save-money-on-winter-clothes-and-coats-11-ways-to-stay-warm-for-less.html">How to Save Money on Winter Clothes and Coats: 11 Ways to Stay Warm for Less</a></p>
+<p><a href="https://thesavvysaverusa.blogspot.com/2026/12/how-to-build-a-christmas-budget-and-stick-to-it.html">How to Build a Christmas Budget (and Actually Stick to It)</a></p>
+<p><a href="https://thesavvysaverusa.blogspot.com/p/savings-at-glance.html">Savings at a Glance: Every Category in One Place</a></p>
+
