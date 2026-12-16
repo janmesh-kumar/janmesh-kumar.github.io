@@ -1,0 +1,76 @@
+POST A — slot A — LIVE immediately
+Title: Chicken Noodle Soup From Scratch: The Winter Bowl That Fixes a Cold Week
+Labels: Chicken Noodle Soup, Winter Soups, Comfort Food
+Slug: chicken-noodle-soup-from-scratch-winter
+Search description: Chicken noodle soup from scratch: tender chicken, sweet carrots, and egg noodles in a golden broth. One pot, about $12, and ready in about an hour.
+HTML body (paste verbatim):
+<p>Every winter has that one week: somebody is sniffling, the light goes at five o&#x27;clock, and nobody wants a project dinner. Chicken noodle soup is the answer American kitchens have trusted for generations — shredded chicken, sweet carrots, celery, and wide egg noodles in a golden broth that tastes like it simmered all day. This version costs about $12 for a pot that feeds six, uses one pot, and is ready in about an hour. The secret is not a secret ingredient. It is building the broth in the pot with bone-in chicken, then cooking the noodles at the very end so they stay springy instead of swelling into paste.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Chicken_noodle_soup_%28cropped%29.jpg/1280px-Chicken_noodle_soup_%28cropped%29.jpg" alt="Chicken Noodle Soup From Scratch: The Winter Bowl That Fixes a Cold Week" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Eli Hodapp from Naperville, United States, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<p>*By The Cozy Kitchen team*</p>
+<p><b>Recipe at a glance:</b> Serves: 6; Prep: 20 minutes; Cook: about 50 minutes; Total: about 1 hour 10 minutes; Difficulty: Easy; Cost: about $11 to $14 for the pot, about $2.10 per serving; Equipment: one large Dutch oven or stockpot; Make ahead: the soup base keeps 3 to 4 days in the fridge, but cook noodles fresh or store them separately.</p>
+<h2>Why Homemade Beats the Can</h2>
+<p>Canned chicken noodle soup has its place in a pantry, but homemade is a different food. The broth has body because the chicken bones and skin give it richness as they simmer. The carrots still taste like carrots. The noodles are tender with a little chew, not soft all the way through. And you control the salt, which matters because a soup meant to comfort should not leave everyone thirsty an hour later.</p>
+<p>This recipe also sits perfectly in mid-December and January cooking. It uses up the last carrots and celery from holiday cooking, it freezes well for the next cold snap, and it is gentle enough for the person who is actually sick while still being a real dinner for everyone else. Serve it with soft dinner rolls or plain buttered toast and call it done.</p>
+<h2>What You Need</h2>
+<ul>
+<li>2 1/2 pounds bone-in, skin-on chicken thighs (about 6 thighs), or a mix of thighs and drumsticks</li>
+<li>1 tablespoon butter or neutral oil</li>
+<li>1 large yellow onion, diced</li>
+<li>4 carrots, peeled and cut into 1/2-inch coins</li>
+<li>3 celery stalks, sliced, leaves reserved if you have them</li>
+<li>3 garlic cloves, minced</li>
+<li>8 cups low-sodium chicken broth, plus more as needed</li>
+<li>2 bay leaves</li>
+<li>1 teaspoon dried thyme, or 4 sprigs fresh thyme</li>
+<li>1 1/2 teaspoons kosher salt, plus more to taste</li>
+<li>1/2 teaspoon black pepper</li>
+<li>6 ounces wide egg noodles (about 3 cups dry)</li>
+<li>1 cup frozen peas (optional, for color and sweetness)</li>
+<li>2 tablespoons chopped fresh parsley or dill</li>
+<li>1 tablespoon lemon juice (optional, but it wakes everything up)</li>
+</ul>
+<p>Bone-in thighs are the budget choice and the flavor choice at the same time: a family pack usually runs $5 to $7, the vegetables about $3, and the noodles and broth a few dollars more. Chicken breast works if that is what you have, but it gives a leaner broth and dries out faster, so the timing note below matters. Wide egg noodles are worth seeking out; they hold their shape in hot broth better than thin spaghetti broken into pieces.</p>
+<h2>How to Make It</h2>
+<h3>Brown the chicken lightly</h3>
+<p>Pat the chicken dry and season it with salt and pepper. Warm the butter in a large pot over medium-high heat and brown the thighs skin-side down for about 5 minutes, until the skin is golden. Flip and cook 2 minutes more. You are not cooking the chicken through; you are leaving browned flavor on the bottom of the pot. Move the chicken to a plate and pour off all but about 1 tablespoon of fat.</p>
+<h3>Soften the vegetables</h3>
+<p>Add the onion, carrots, and celery to the pot with a pinch of salt. Cook for about 6 minutes, stirring now and then and scraping up the browned bits, until the onion is translucent and the carrots have lost their raw edge. Add the garlic and thyme and cook 30 seconds, just until fragrant. This step is where the soup stops tasting like boiled vegetables and starts tasting like dinner.</p>
+<h3>Simmer the broth</h3>
+<p>Pour in the broth, add the bay leaves, salt, and pepper, and return the chicken and any juices to the pot. Bring it to a boil, then turn the heat down to a gentle simmer, cover partly, and cook for 25 to 30 minutes. The USDA safe minimum internal temperature for poultry is 165°F, and thighs simmered this long will be well past it, which is why the meat shreds so easily. Skim any foam or excess fat from the surface if you like a clearer broth.</p>
+<h3>Shred the chicken</h3>
+<p>Lift the chicken out with tongs and let it cool just until you can handle it. Discard the skin and bones and shred the meat into bite-size pieces with two forks. If you want a richer broth, you can return the bones to the pot for 10 more minutes of simmering before the noodles go in, then fish them out. Return the shredded meat to the pot and taste the broth. It should be well seasoned and savory on its own, because the noodles will absorb some of that seasoning.</p>
+<h3>Cook the noodles last</h3>
+<p>Bring the soup back to a lively simmer and stir in the egg noodles. Cook according to the package timing, usually 6 to 8 minutes, until just tender. Add the peas in the last 2 minutes if you are using them. Turn off the heat, remove the bay leaves, and stir in the parsley and lemon juice. Let the pot sit for 5 minutes before serving; the noodles will finish softening and the broth will settle into itself. Ladle into deep bowls, making sure every serving gets plenty of chicken, carrots, and noodles.</p>
+<h2>Make It Ahead, Store It, Reheat It</h2>
+<p>The smart make-ahead move is to cook the soup base — everything except the noodles and peas — then cool and refrigerate it. USDA guidance puts cooked poultry dishes at 3 to 4 days in a refrigerator kept at or below 40°F. When you are ready to eat, bring the base back to a simmer and cook fresh noodles right in it. If you already have leftover finished soup, store it as is, but know the noodles will keep drinking broth overnight; loosen each bowl with a splash of broth or water when reheating.</p>
+<p>Reheat leftovers until steaming hot throughout; the USDA puts reheating leftovers at 165°F. Do not leave the pot sitting out for more than 2 hours, which is the USDA line for perishable food at room temperature. For the freezer, freeze the base without noodles for up to 3 months, thaw it in the fridge overnight, and cook noodles fresh. That one habit is the difference between freezer soup that tastes homemade and freezer soup that tastes like a compromise.</p>
+<h2>Make It Your Own</h2>
+<p>Use leftover roast chicken or turkey: skip the browning, build the vegetable base with the full 8 cups of broth plus an extra cup, and stir in about 4 cups of shredded cooked meat before the noodles. For a heartier bowl, add a diced potato with the carrots. For a brighter, more modern bowl, finish with dill and extra lemon instead of parsley. A pinch of turmeric gives the broth a deeper golden color without changing the flavor much, and a parmesan rind simmered in the broth — fished out before serving — adds quiet richness that nobody can quite name.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chicken_noodle_soup.jpg/1280px-Chicken_noodle_soup.jpg" alt="Chicken Noodle Soup From Scratch: The Winter Bowl That Fixes a Cold Week" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Debs (ò‿ó)♪ from Bellevue, WA, USA, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Cooking the noodles too early.</b> Noodles added at the start of a long simmer turn soft and cloudy and keep swelling in leftovers. They belong in the last 8 minutes, every time.</p>
+<p><b>Boiling hard instead of simmering.</b> A rolling boil toughens the chicken and clouds the broth. Keep the surface at a gentle, lazy simmer with occasional bubbles.</p>
+<p><b>Underseasoning the broth.</b> Noodles and chicken are both mild, so the broth has to carry the bowl. Taste before the noodles go in and again at the end.</p>
+<p><b>Using only chicken breast for a long simmer.</b> Breast meat dries and turns stringy. If you use it, poach it gently for 15 to 18 minutes, shred it, and return it at the end.</p>
+<p><b>Skipping the acid and herbs.</b> A spoonful of lemon juice and fresh parsley at the end is what makes the soup taste fresh instead of flat. Do not skip the finish.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I use a rotisserie chicken?</b><br>Yes, and it turns this into a 35-minute dinner. Build the vegetable base, use the full broth plus an extra cup to make up for the missing bones, and stir in the shredded rotisserie meat just before the noodles. The broth will be a little lighter, so season it well and do not skip the lemon.</p>
+<p><b>Why is my broth cloudy?</b><br>Usually the soup boiled too hard, or the noodles cooked in it for too long and released their starch. A gentle simmer and late noodles fix both. Cloudy broth still tastes fine, so do not throw out a good pot over looks.</p>
+<p><b>Can I make this in a slow cooker?</b><br>Cook the chicken, vegetables, and broth on low for 5 to 6 hours, shred the chicken, then turn the cooker to high, stir in the noodles, and cook 20 to 30 minutes until tender. Add the peas, herbs, and lemon at the end, exactly as on the stove.</p>
+<h2>The bottom line</h2>
+<p>Chicken noodle soup from scratch is winter cooking at its most honest: browned thighs, carrots and celery softened in the same pot, a golden broth, and egg noodles cooked at the very end so they stay springy. About $12 feeds six people, the base keeps for days, and the freezer version is ready for the next cold week. Make the big pot. Somebody in the house will be glad you did.</p>
+<h2>Keep reading</h2>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/12/chicken-pot-pie-from-scratch-creamy-flaky.html">Chicken Pot Pie From Scratch: Creamy, Flaky, and Worth the Hour</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-butternut-squash-soup-winter.html">Creamy Butternut Squash Soup: The Winter Soup Everyone Asks For</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/how-to-make-turkey-stock-from-carcass.html">How to Make Turkey Stock From the Carcass (and What to Cook With It)</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/leftover-turkey-pot-pie-from-scratch.html">Leftover Turkey Pot Pie: The Best Thing to Make With What&#x27;s Left</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-mashed-potatoes-that-stay-hot.html">Creamy Mashed Potatoes That Stay Hot Until Dinner Is Served</a></p>
+<p><a href="https://everydaykitchenusa.blogspot.com/2026/11/soft-dinner-rolls-buttery-fluffy.html">Soft Dinner Rolls: Buttery, Fluffy, and Ready in Under Two Hours</a></p>
+

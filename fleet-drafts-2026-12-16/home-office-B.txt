@@ -1,0 +1,68 @@
+POST B — slot B — LIVE immediately
+Title: How to Organize Your Desk for January: A One-Hour Declutter That Sticks
+Labels: Desk Organization, Home Office Reset, Remote Work Setup
+Slug: organize-your-desk-january-declutter
+Search description: Organize your desk for January in one hour: clear zones, paper rules, drawer fixes, cable cleanup, and a five-minute reset that keeps it tidy.
+HTML body (paste verbatim):
+<p>January is when the desk tells the truth about December. Holiday cards, shipping boxes, chargers for gifts, receipts you meant to file, and a mug collection that quietly became three. A full home-office makeover is not required. One focused hour, a trash bag, and a few rules about what earns desk space will get you a surface you can actually work on — and, more importantly, one that stays that way past the second week of the year.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Workspace_organization_%28Unsplash%29.jpg/1280px-Workspace_organization_%28Unsplash%29.jpg" alt="How to Organize Your Desk for January: A One-Hour Declutter That Sticks" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Jeff Sheldon, CC0, via Wikimedia Commons</p>
+</div>
+<p><b>By The Home Office Guide team</b> · December 2026</p>
+<div style="border: 2px solid #78350F; background: #FDF6EC; padding: 12px 16px; margin: 16px 0;">
+<p><b>Home office at a glance:</b> Empty the desk completely, wipe it down, then put back only what you use daily, in zones: work center, paper in-tray, and one small home for chargers and tools. Everything else gets a drawer, a shelf, or the recycling bin. Finish with a five-minute end-of-day reset rule.</p>
+</div>
+<h2>Set up for the hour: bag, box, and timer</h2>
+<p>You need three containers and a timer. A trash or recycling bag for obvious junk, a box for things that belong in another room, and a small &quot;decide later&quot; box for the handful of items you genuinely cannot judge today. Set the timer for 60 minutes. The deadline is not about speed for its own sake; it stops the declutter from turning into a nostalgic tour of every notebook you have owned since 2023.</p>
+<p>Work with music or a podcast if that helps, but keep your phone in another room. Desk organizing fails when every cable becomes a reason to check messages. If an hour feels impossible, do the desk surface only and schedule drawers for another day — a clear surface alone changes how the room feels.</p>
+<h2>Step 1: Empty everything, then clean the bare desk</h2>
+<p>Take everything off the desk. Everything — monitor stand, keyboard, the plant, the pen cup, the mystery adapter. A partial clear just shuffles piles around. Once the surface is bare, wipe it down, clean the monitor screen with a dry microfiber cloth, and shake the crumbs out of the keyboard over the trash. This is also the moment to notice damage: a wobbly leg, a peeling desk edge, a power strip buried where your feet kick it.</p>
+<p>While the desk is empty, look at the wall and floor around it. Cables trailing to the floor, a printer balanced on a box, bags that live permanently beside the chair — these are part of the desk whether you planned them or not. Note the worst offender to fix today and let the rest wait.</p>
+<h2>Step 2: Sort into daily, weekly, and gone</h2>
+<p>Now judge each item by how often your hand actually reaches for it. Daily items — keyboard, mouse, notebook, water bottle, the pen you truly use — earn surface space. Weekly items — spare cables, reference books, the good scissors — earn a drawer or shelf within arm&#x27;s reach. Everything else is either stored elsewhere, donated, or recycled. Be specific: &quot;might need it someday&quot; is how three phone chargers for phones you no longer own survive another year.</p>
+<p>Paper deserves its own pass. Sort it into act, file, and recycle. Act means it needs a signature, a payment, or a reply this week. File means tax records, warranties, and contracts you must keep. Recycle is everything else, and for most desks it is the biggest pile. Shred anything with account numbers or personal details rather than binning it whole.</p>
+<h2>Step 3: Put it back in zones, not piles</h2>
+<p>Return items in three zones. The work center holds your screen, keyboard, and mouse, with clear space in front for a notebook. One side zone holds a single paper in-tray — every incoming sheet lands there and nowhere else — plus your current notebook. The other side holds the small stuff in one container: pens, sticky notes, charging cable, lip balm, whatever you reach for without thinking.</p>
+<p>Zones work because they give every object an address. When the desk starts to drift in February, you are not re-deciding the whole system; you are just returning things to addresses. Keep the zones honest about size. A pen cup holding four pens is a tool; a pen cup holding twenty is storage pretending to be a tool.</p>
+<h2>Step 4: Fix the drawer and the cables while you are here</h2>
+<p>Pick the worst drawer — usually the one that will not close — and empty it the same way. Drawer dividers or even small boxes turn one junk drawer into sections: cables, tools, stationery, personal. Label nothing if you will remember; label everything if someone else uses the desk. Coiled cables held with a Velcro tie stop the drawer from becoming a nest, and one labeled pouch for travel chargers means packing for a trip stops being a scavenger hunt.</p>
+<p>On the desk itself, route the cables you kept so they drop behind the desk in one bundle rather than five separate trails. A simple cable tray or a few adhesive clips under the back edge costs little and makes cleaning under the desk possible. Leave one charging cable reachable and coil the rest out of sight.</p>
+<h2>Step 5: The five-minute reset that makes it stick</h2>
+<p>Organization survives on a closing routine, not willpower. At the end of each workday, spend five minutes: papers into the in-tray, mug to the kitchen, notebook closed in its zone, chair pushed in, tomorrow&#x27;s top task written on a sticky note or the first line of the notebook. It feels almost too small to matter, which is exactly why it works — you are never facing a full declutter again, only a day&#x27;s worth of drift.</p>
+<p>Once a week, empty the in-tray completely: act, file, recycle. Once a month, glance at the zones and evict anything that crept in and stayed. January&#x27;s hour buys you the system; these small resets are the rent.</p>
+<h2>What it costs</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0;">
+<tr><th style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Item</th><th style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Typical US price</th><th style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">What it fixes</th></tr>
+<tr><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Paper in-tray or letter tray</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">$12–$30</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Paper piles spreading across the desk</td></tr>
+<tr><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Desk organizer or pen cup</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">$10–$25</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Small items with no home</td></tr>
+<tr><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Drawer dividers</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">$15–$35</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">The junk drawer that will not close</td></tr>
+<tr><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Cable tray and Velcro ties</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">$15–$40</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Cable trails behind and under the desk</td></tr>
+<tr><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Small desktop shelf or monitor riser</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">$25–$60</td><td style="border: 1px solid #ccc; padding: 6px 8px; text-align: left;">Dead space under the monitor, storage on top</td></tr>
+</table>
+<p>Prices are typical US ranges, not quotes for a specific product. Notice that the whole list is optional: boxes you already own can do the same jobs for a month while you learn what you actually need.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Inbox_trays.jpg/1280px-Inbox_trays.jpg" alt="How to Organize Your Desk for January: A One-Hour Declutter That Sticks" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Khairil Yusof, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Buying organizers before decluttering.</b> Containers bought first just give clutter nicer housing. Empty, sort, and zone first; then buy only for the gaps that remain.</p>
+<p><b>Keeping a &quot;just in case&quot; pile on the desk.</b> It grows. Put undecided items in the decide-later box, date it, and if you have not opened it in a month, donate or recycle the contents without re-sorting.</p>
+<p><b>Organizing for the photo, not the work.</b> A desk with nothing on it looks great and works badly if you need a notebook, a reference book, and a charger within reach. Daily tools belong out; the goal is clear, not empty.</p>
+<p><b>Letting paper land anywhere.</b> One in-tray, no exceptions. The moment a bill lands beside the keyboard &quot;for now,&quot; the piles are back.</p>
+<p><b>Skipping the reset because the day ran long.</b> Five minutes is the whole maintenance plan. On brutal days, do the two-minute version: papers in the tray, mug out, chair in.</p>
+<h2>Frequently asked questions</h2>
+<p><b>How long does a real desk declutter take?</b><br />About an hour for the surface, zones, and one drawer, if you keep decisions brisk. A desk buried under months of paper may need a second session for filing, but the surface itself should be clear in one sitting.</p>
+<p><b>What should actually stay on my desk?</b><br />Only what you touch daily: screen, keyboard, mouse, current notebook, water, and one small container of tools. If you have not used it this week, it belongs in a drawer or elsewhere.</p>
+<p><b>How do I keep my desk organized after January?</b><br />The five-minute end-of-day reset plus a weekly in-tray clear-out. Systems fail when maintenance is a big monthly project; they hold when it is a tiny daily habit.</p>
+<h2>The bottom line</h2>
+<p>A tidy desk is not a personality trait; it is a small system with addresses for things and a five-minute closing routine. Give January one honest hour — empty, sort, zone, fix the worst drawer — and the desk stops being another item on your to-do list and goes back to being the place you get things done.</p>
+<h2>Keep reading</h2>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/home-office-reset-new-year-upgrades.html">Home Office Reset for the New Year: 10 Small Upgrades Under $50 Each</a></p>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/cable-management-under-desk-hide-cords.html">Cable Management Under Your Desk: Hide Every Cord in an Afternoon</a></p>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/small-home-office-ideas-tiny-corner.html">Small Home Office Ideas: Fit a Real Desk Into a Tiny Corner</a></p>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/home-office-budget-2027-what-to-buy-first.html">Home Office Budget for 2027: What to Buy First With $100, $300 or $750</a></p>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/home-office-printer-setup-inkjet-laser.html">Home Office Printer Setup: Inkjet vs Laser and Where to Put It</a></p>
+<p><a href="https://thehomeofficeguideusa.blogspot.com/2026/12/how-to-set-up-a-home-office-2026.html">How to Set Up a Home Office: The Complete Beginner&#x27;s Guide (2026)</a></p>
+
