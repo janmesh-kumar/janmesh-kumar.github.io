@@ -1,0 +1,53 @@
+POST C — slot C — SCHEDULE 17 Dec 2026 16:30 IST (if that time has passed, publish LIVE instead)
+Title: Electric Blanket Safety This Winter: Age Limits, Auto Shutoff, and When to Replace Yours
+Labels: Home Safety, Winter Safety, Fire Safety
+Slug: electric-blanket-safety-winter-age-limits-auto-shutoff
+Search description: Electric blanket safety this winter: age limits, auto shutoff, flat use and washing rules, plus warning signs that mean replace it before a fire.
+HTML body (paste verbatim):
+<p>An electric blanket is one of winter&#x27;s great comforts: a warm bed on a cold night, a heated throw on the couch, and a heating bill that stays a little lower because the thermostat can too. It is also a heating appliance full of thin wires that gets folded, bunched, sat on, washed, and stored in a closet for eight months, then plugged in again by someone who has forgotten how old it is. Used well, a modern electric blanket is safe. Used past its life or against its instructions, it is a fire risk sleeping in the bed with you.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Electric_blanket_Sharp_HB-C11S.jpg/1280px-Electric_blanket_Sharp_HB-C11S.jpg" alt="Electric Blanket Safety This Winter: Age Limits, Auto Shutoff, and When to Replace Yours" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Qurren, CC BY-SA 3.0, via Wikimedia Commons</p>
+<p style="font-size: 13px; color: #666;">By The Safe Haven team · Updated December 17, 2026</p>
+</div>
+<div style="border: 2px solid #1E3A8A; background: #EFF6FF; padding: 12px 16px; margin: 16px 0;">
+<p><b>Cost &amp; protection at a glance:</b> A new electric blanket or heated throw typically costs $40 to $120, and replacing an old one is cheaper than any fire. The U.S. Consumer Product Safety Commission and fire departments give consistent advice: look for a recognized safety certification mark, use the auto-shutoff feature, never fold or bunch the blanket while it is on, and retire blankets that are worn, damaged, or many years old. If you cannot remember when you bought yours, that is information, not a detail to shrug off.</p>
+</div>
+<h2>How old is too old?</h2>
+<p>Electric blankets wear out from the inside. The heating wires flex every time the blanket is folded, bunched, or stored, and insulation can crack in ways you cannot see. Manufacturers commonly advise replacing electric blankets after about 10 years, and fire services often suggest sooner if the blanket shows wear. Treat any blanket with scorch marks, frayed fabric, exposed or visibly damaged wiring, a cracked or hot controller, or a cord that is frayed or loose at the connector as retired, not repaired. There is no safe home repair for a heating wire.</p>
+<p>Before the first cold night, lay the blanket flat in good light and inspect both sides, the cord, the plug, and the controller. Plug it in while you are awake and nearby, run it through its settings, and feel for uneven hot spots, dead zones, or a controller that gets warm. A blanket that heats in patches or smells of hot dust and plastic after the first few minutes should be unplugged and replaced, not given a second chance at 2 a.m.</p>
+<h2>Buy the safety features, not just the softness</h2>
+<p>A replacement blanket should carry a recognized certification such as UL or ETL, an automatic shutoff that turns it off after a set number of hours, and controls you can read and reach in the dark. Auto shutoff matters because the classic electric blanket fire involves a blanket left on, folded or covered, heating one spot for hours. Preheat features that warm the bed and then step down to a lower setting give you the comfort with less risk than running on high all night.</p>
+<p>Size matters too. A blanket that is too large for the bed gets tucked, folded, and bunched, which is exactly what heating wires dislike. Buy the size made for the bed, lay it flat, and keep the controller and cord where they will not be trapped under the mattress, pinched by the bed frame, or tripped over in the dark. Heated throws for the couch follow the same rules in miniature: flat, supervised, and off when you leave the room or fall asleep.</p>
+<h2>The rules that prevent most fires</h2>
+<p>Use the blanket flat and unfolded, on top of the bed, never under you as a mattress pad unless it was specifically made and labeled as a heated mattress pad. Do not tuck the wired portion tightly under the mattress, do not pile heavy comforters, pillows, or laundry on top of a running blanket, and do not let pets sleep on it; claws, chewing, and a pet&#x27;s weight on one spot all damage wires, and a pet cannot tell you it feels too hot.</p>
+<p>Never use an electric blanket with a baby, a young child, or anyone who cannot feel heat well or cannot remove the blanket themselves, including people with certain circulation or nerve conditions, unless a clinician says otherwise. The same caution applies to anyone who might fall asleep deeply and not wake to overheating. Keep the blanket away from water, never use it on a waterbed unless the manufacturer explicitly allows it, and unplug it when it is not in use rather than trusting the switch alone. A surge protector does not make an old blanket young again.</p>
+<h2>Washing and storage decide next winter</h2>
+<p>Most modern electric blankets are machine washable, but only on the gentle cycle, in cool or lukewarm water, and only after disconnecting the controller and cord exactly as the label directs. Never dry-clean an electric blanket, because the solvents can damage wire insulation, and never wring or twist it. Air-dry it flat or over a line until it is completely dry, inside and out, before plugging it in; a damp blanket and a wall outlet are a bad combination. If the care label is missing or unreadable, that is another vote for replacement.</p>
+<p>Store the blanket loosely rolled or folded as few times as possible, in a cool, dry place, with nothing heavy stacked on top of it. Do not store it tightly compressed in a vacuum bag, and do not use it as padding under stored boxes. When you take it out next winter, repeat the flat inspection and the awake test run before the first night. The two minutes that takes is the whole maintenance program.</p>
+<h2>Heated throws, pads, and the rest of the family</h2>
+<p>Heated throws, heating pads, and electric mattress pads share the same failure modes, so apply the same inspection, age, and shutoff logic. Heating pads deserve extra care because people use them on sore muscles while drowsy; use the lowest effective setting, use the auto shutoff, never lie on top of a pad unless it is designed for that, and never use one on a child or on numb skin. If a pad or throw has a damaged cord or a controller that flickers, it goes, however fond of it you are.</p>
+<p>Space heaters get more attention, and our space heater guide below covers them, but the blanket rules are simpler because the appliance is in the bed. Flat, certified, auto shutoff, inspected, and replaced on schedule covers nearly all of it.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Electric_blanket_Sharp_HB-C11S_controller.jpg/1280px-Electric_blanket_Sharp_HB-C11S_controller.jpg" alt="Electric Blanket Safety This Winter: Age Limits, Auto Shutoff, and When to Replace Yours" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Qurren, CC BY-SA 3.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Keeping a blanket for decades.</b> Wires and insulation age invisibly. If yours is around ten years old or older, or you cannot date it, replace it this winter.</p>
+<p><b>Folding or bunching it while it runs.</b> Folded sections trap heat against the wires. Lay it flat, keep heavy bedding off it, and let the auto shutoff do its job.</p>
+<p><b>Letting pets and small children sleep on it.</b> Claws damage wires and neither pets nor babies can report overheating. Keep the blanket for awake, able adults.</p>
+<p><b>Washing it like ordinary bedding.</b> Hot water, wringing, dry cleaning, and plugging in while damp all damage or endanger. Follow the care label or replace the blanket.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Can I sleep all night with an electric blanket on?</b><br />A modern certified blanket with auto shutoff, used flat on a low setting, is designed for overnight use, but preheating the bed and turning it down or off is safer still. Never sleep with an old or damaged blanket running.</p>
+<p><b>How do I know if my blanket is too old?</b><br />Check the label for a manufacture date and inspect for scorching, fraying, hot spots, and cord damage. Around ten years, or any visible damage, means replace it.</p>
+<p><b>Is a heated mattress pad safer than a blanket?</b><br />It is designed to be slept on and usually has auto shutoff, which helps, but it follows the same rules: certified, inspected, flat, and replaced when worn or old.</p>
+<p>An electric blanket should be boring: certified, flat, gently warm, and off by itself before morning. Inspect the one you own this week, retire it without sentimentality if it is old or damaged, and buy the replacement for its shutoff timer as much as its softness. Winter comfort is worth having, and it is worth having safely.</p>
+<h2>Keep reading</h2>
+<p><a href="https://thesafehavenusa.blogspot.com/2026/12/space-heater-safety-stay-warm-without-starting-fire.html">Space Heater Safety: How to Stay Warm Without Starting a Fire</a></p>
+<p><a href="https://thesafehavenusa.blogspot.com/2026/12/furnace-safety-check-winter-tune-up-carbon-monoxide.html">Furnace Safety Check: What a Winter Tune-Up Should Include</a></p>
+<p><a href="https://thesafehavenusa.blogspot.com/2026/12/fireplace-chimney-safety-prevent-chimney-fire-winter.html">Fireplace and Chimney Safety: How to Prevent a Chimney Fire This Winter</a></p>
+<p><a href="https://thesafehavenusa.blogspot.com/2026/11/smoke-carbon-monoxide-detectors-where-to-put-replace.html">Smoke and Carbon Monoxide Detectors: Where to Put Them and When to Replace Them</a></p>
+<p><a href="https://thesafehavenusa.blogspot.com/2026/12/how-to-keep-your-home-safe-during-a-power-outage.html">How to Keep Your Home Safe During a Power Outage</a></p>
+<p><a href="https://thesafehavenusa.blogspot.com/p/start-here.html">Start Here: Find the Right Guide for Your Home</a></p>
+
