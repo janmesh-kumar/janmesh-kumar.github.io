@@ -1,0 +1,64 @@
+POST B — slot B — LIVE immediately
+Title: Dryer Taking Too Long to Dry? 8 Fixes for Slow Loads
+Labels: Laundry, Troubleshooting, DIY Repairs
+Slug: dryer-taking-too-long-to-dry-fix
+Search description: Dryer taking two cycles to dry towels? Clean the lint screen and vent, check load size and settings — and spot the fire warning signs early.
+HTML body (paste verbatim):
+<p>Holiday laundry is relentless: guest towels, table linens, kids&#x27; pajamas and the sweater somebody spilled eggnog on. When every load needs a second cycle, the dryer is telling you something. Slow drying usually means restricted airflow, and restricted airflow in a dryer is not just slow — lint buildup is a genuine fire risk, so this is a December fix worth doing properly.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tumble_Dryer_2.JPG/1280px-Tumble_Dryer_2.JPG" alt="Dryer Taking Too Long to Dry? 8 Fixes for Slow Loads" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Sweetie candykim, CC0, via Wikimedia Commons</p>
+</div>
+<p><b>By The Appliance Guide team</b> · Updated December 18, 2026</p>
+<div style="border: 2px solid #075985; background: #EFF6FF; padding: 12px 16px; margin: 16px 0;">
+<p><b>Appliance at a glance:</b> A dryer needs heat and moving air. Clean the lint screen every load, wash it if dryer-sheet residue coats the mesh, and check that the vent hose behind the machine is not kinked or crushed and that the outside vent flap opens freely. The U.S. Fire Administration advises cleaning the lint filter before or after every load and having the vent system inspected and cleaned regularly. If the dryer itself is hot to the touch, smells scorched, or shuts off mid-cycle, stop using it and call a professional.</p>
+</div>
+<h2>1. Clean the lint screen — then wash it</h2>
+<p>Pull the lint screen and peel the lint off by hand after every load. Then hold the screen under a faucet. If water pools on the mesh instead of passing through, dryer sheets and fabric softener have left an invisible film that chokes airflow even when the screen looks clean. Scrub it gently with warm soapy water and a soft brush, rinse, and let it dry fully before sliding it back.</p>
+<p>This two-minute job fixes a surprising number of slow dryers, especially in homes that use dryer sheets with every load. If the screen is torn or warped, replace it; lint that slips past ends up inside the machine and the vent.</p>
+<h2>2. Check the vent hose behind the dryer</h2>
+<p>Slide the dryer out carefully — unplug it first, and shut off the gas valve if it is a gas model and you need to move it far. Look at the flexible hose connecting the dryer to the wall. A hose that is kinked, crushed flat behind the machine, sagging in a U-shape full of lint, or made of thin foil or plastic is restricting airflow and collecting lint where it can ignite.</p>
+<p>Short, smooth, rigid or semi-rigid metal duct is the safest route, with as few bends as possible. Reconnect clamps snugly, push the dryer back without crushing the hose, and leave a few inches of clearance. If you smell gas at any point, stop, leave the area and call your gas utility.</p>
+<h2>3. Go outside and check the vent flap</h2>
+<p>While the dryer runs, step outside to the vent outlet. You should feel a strong, warm stream of air and see the flap or louvers open fully. A weak trickle, a flap stuck with lint, a bird nest, or ice forming over the outlet in a cold snap all point to a blockage between the dryer and the outdoors.</p>
+<p>Clear lint and debris from the outlet by hand. If airflow is still weak, the duct run itself likely needs cleaning with a vent brush kit, typically $15 to $40, worked from both ends. Long runs with several elbows collect lint fastest and may be worth a professional cleaning, often $100 to $200 depending on length and access.</p>
+<h2>4. Stop overloading the drum</h2>
+<p>A dryer packed to the door cannot tumble, and clothes that cannot tumble cannot dry evenly. Fill the drum no more than about two-thirds to three-quarters full, and separate heavy items like jeans and towels from light shirts. One giant mixed load of holiday bedding will take far longer than two sensible ones.</p>
+<p>Sort by fabric weight as well as color. A load of towels plus a few thin pillowcases leaves the towels damp and over-dries everything else. Smaller, even loads also come out with fewer wrinkles, which matters when the ironing board is buried under wrapping paper.</p>
+<h2>5. Use the right cycle and heat setting</h2>
+<p>Sensor-dry cycles judge moisture and stop when clothes are dry, which saves energy — but a coated moisture sensor or an overloaded drum can fool them into stopping early or running forever. Wipe the two metal sensor strips inside the drum with a cloth dampened with rubbing alcohol if your manual allows it, since softener residue insulates them.</p>
+<p>Also confirm the heat setting matches the load. A load of towels on an air-fluff or ultra-low setting will still be damp at Christmas. Conversely, blasting delicates on high heat shrinks and damages them. Match heat to fabric, and use timed dry for one test load to see whether the dryer heats consistently.</p>
+<h2>6. Check that the washer is spinning properly</h2>
+<p>Sometimes the dryer is innocent and the washer is handing it soaking clothes. If laundry comes out dripping or much heavier than usual, the washer may not be reaching full spin speed because the load is unbalanced, the drain is slow, or a small item is trapped in the pump filter. Run a spin-only cycle on a balanced load and compare.</p>
+<p>Clothes should leave the washer damp, not wet. Fixing a washer spin problem can cut drying time more than anything you do to the dryer itself, and it saves wear on both machines.</p>
+<h2>7. Mind winter conditions: cold rooms and long vents</h2>
+<p>A dryer in an unheated garage or basement works harder in December, and a long vent run through a cold crawl space can condense moisture that mixes with lint into a stubborn paste. Keep the laundry area reasonably warm if you can, and make sure the vent duct is not disconnected anywhere along its run — a separated joint dumps warm, moist, linty air into the wall or attic.</p>
+<p>Check the area behind and under the dryer for lint drifts. Vacuum them up with the machine unplugged. Lint near a gas burner&#x27;s flame or an electric heating element is exactly what you do not want.</p>
+<h2>8. Watch for the warning signs that mean stop</h2>
+<p>Slow drying plus any of these symptoms means unplug the dryer and call for service: a burning or scorched smell, the top of the dryer too hot to touch, clothes coming out unusually hot, the dryer shutting off mid-cycle, or visible lint and scorching around the door or drum. These can signal a failing heating element, a blocked internal duct or a thermostat problem.</p>
+<p>The U.S. Fire Administration&#x27;s dryer safety guidance is blunt about cleaning lint and vents because lint is highly flammable. A dryer that takes two cycles is asking for attention; a dryer that smells like burning is demanding it.</p>
+<h2>Repair or call a pro?</h2>
+<p>Call a professional if cleaning the screen, hose and outside vent does not restore normal drying, if the dryer makes grinding or squealing noises, if a gas dryer smells of gas, or if you suspect the heating element, igniter or control board. Always unplug an electric dryer before any inspection beyond the lint screen, shut off the gas supply before moving a gas dryer, and leave gas connections and internal wiring to a qualified technician. Vent cleaning and load habits are DIY; burner and element work is not.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2022-12-26_14_55_21_An_icicle_on_a_clothing_dryer_vent_during_a_severe_cold_snap_at_a_house_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/1280px-thumbnail.jpg" alt="Dryer Taking Too Long to Dry? 8 Fixes for Slow Loads" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Famartin, CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Skipping the lint screen &quot;just this once.&quot;</b> Every load adds lint. Clean the screen each time and wash it when water stops passing through the mesh.</p>
+<p><b>Using a long, sagging foil or plastic vent hose.</b> It kinks, crushes and traps lint. Short, smooth metal duct with gentle bends is safer and dries faster.</p>
+<p><b>Cramming in one giant load.</b> Overfilled drums cannot tumble. Two medium loads dry faster than one stuffed one, every time.</p>
+<p><b>Ignoring a hot cabinet or burning smell.</b> Those are stop-and-call symptoms, not quirks to live with through the holidays.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Why does my dryer take two cycles to dry towels?</b><br />Restricted airflow is the most common cause: a coated lint screen, a kinked or lint-filled vent hose, or a blocked outside flap. Overloading and a washer that is not spinning well are the next suspects. Work through them in that order.</p>
+<p><b>How often should I clean the dryer vent duct?</b><br />Check airflow at the outside vent a few times a year and clean the duct at least annually, sooner if drying slows, the laundry room feels humid, or you see lint around the outlet. Long or bent runs need attention more often.</p>
+<p><b>Is it safe to run the dryer while I am out or asleep?</b><br />It is safer not to. Lint fires can start without warning, so run the dryer when someone is home and awake, and clean the lint screen every load.</p>
+<p>A dryer that dries in one cycle again is mostly about air: clean screen, clear hose, open outside flap, sensible loads. Spend half an hour on airflow now and holiday laundry stops eating your evenings — and your dryer runs safer all winter.</p>
+<h2>Keep reading</h2>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/dryer-not-heating-how-to-fix-it.html">Dryer Not Heating? How to Find the Fault and Fix It</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/washing-machine-not-spinning-fix.html">Washing Machine Not Spinning? How to Fix the Common Causes</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/how-to-clean-a-washing-machine.html">How to Clean a Washing Machine: The Monthly Routine That Stops Smells and Mold</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/front-load-vs-top-load-washer-2026.html">Front-Load vs Top-Load Washer: Which Is Right for Your Home in 2026?</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/how-to-clean-a-dishwasher.html">How to Clean a Dishwasher: The Monthly Routine That Stops Smells and Cloudy Glasses</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/garbage-disposal-not-working-fix.html">Garbage Disposal Not Working? How to Reset and Unjam It Safely</a></p>
+

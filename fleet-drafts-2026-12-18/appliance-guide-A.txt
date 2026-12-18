@@ -1,0 +1,64 @@
+POST A — slot A — LIVE immediately
+Title: Furnace Blowing Cold Air? 8 Checks Before You Call for Help
+Labels: Heating, Troubleshooting, DIY Repairs
+Slug: furnace-blowing-cold-air-fix
+Search description: Furnace blowing cold air a week before Christmas? Check the thermostat, filter, vents and breaker first — and know the gas smells that mean call now.
+HTML body (paste verbatim):
+<p>Few things ruin a December evening faster than putting your hand over a heating vent and feeling cold air. With guests arriving and temperatures dropping outside, a furnace that blows cold can feel like an emergency. Sometimes it is. Often, though, the cause is a thermostat setting, a clogged filter or a tripped breaker — problems you can find in ten minutes without touching anything dangerous.</p>
+<!--more-->
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Setting_the_temperature_on_a_digital_thermostat_while_standing_by_a_wall_in_the_home_during_an_indoor_activity.jpg/1280px-Setting_the_temperature_on_a_digital_thermostat_while_standing_by_a_wall_in_the_home_during_an_indoor_activity.jpg" alt="Furnace Blowing Cold Air? 8 Checks Before You Call for Help" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<p><b>By The Appliance Guide team</b> · Updated December 18, 2026</p>
+<div style="border: 2px solid #075985; background: #EFF6FF; padding: 12px 16px; margin: 16px 0;">
+<p><b>Appliance at a glance:</b> Start with the thermostat (set to Heat, fan on Auto, temperature above room temperature), then check the filter, open vents and the breaker. The U.S. Department of Energy (DOE) notes that a dirty filter slows airflow and makes a system work harder to keep you warm. If you smell gas, hear a carbon monoxide alarm, or see scorching or water pooling at the furnace, stop troubleshooting, leave the area if gas is strong, and call your gas utility or 911 from outside.</p>
+</div>
+<h2>1. Check the thermostat before anything else</h2>
+<p>It sounds too simple, but thermostat settings cause a large share of &quot;no heat&quot; calls. Confirm the mode is Heat, not Cool or Off — easy to bump when a houseful of guests is adjusting things. Set the target temperature a few degrees above the current room reading and listen for a click and the furnace starting within a minute or two.</p>
+<p>Check the fan setting too. If the fan is set to On instead of Auto, the blower runs constantly, including between heating cycles, so vents blow room-temperature air that feels cold on your skin. Switch it to Auto and give the system a full cycle. If the thermostat screen is blank, replace its batteries if it uses them; many models quietly die in winter just when you need them most.</p>
+<h2>2. Replace a clogged furnace filter</h2>
+<p>A filter packed with dust, pet hair and holiday glitter restricts airflow. With too little air moving across the heat exchanger, a gas furnace can overheat and shut its burners off on a safety limit, while the blower keeps running — exactly the &quot;fan works, air is cold&quot; symptom. Pull the filter out and hold it up to a light. If you cannot see light through it, replace it.</p>
+<p>Match the size printed on the frame, such as 16x25x1 inches, and install the new one with the airflow arrow pointing toward the furnace. Basic filters often cost $5 to $20 each in U.S. stores, far less than an emergency service visit, which commonly starts well above $100 before any parts. During heavy winter use, check a one-inch filter monthly.</p>
+<h2>3. Open the vents and clear the returns</h2>
+<p>Walk room to room and make sure supply vents are open and not blocked by a Christmas tree, wrapped presents, rugs or furniture pushed against the wall for a party. Closing vents in unused rooms does not save the energy people expect, and closing too many raises pressure in the ductwork and can reduce airflow overall.</p>
+<p>Return-air grilles matter just as much. If a return is blocked by a couch or a stack of storage bins, the furnace cannot pull enough air back to heat and recirculate. Keep at least a clear path in front of every return, and vacuum dust off the grille while you are there.</p>
+<h2>4. Check the breaker and the furnace switch</h2>
+<p>A furnace has an electrical supply even if it burns gas. Find the breaker labeled Furnace or HVAC in your panel. If it sits in the middle position or shows an orange flag, switch it fully off, then back on once. If it trips again right away, leave it off and call a professional — repeated tripping points to an electrical fault, not a nuisance.</p>
+<p>Also look for the furnace service switch, which looks like an ordinary light switch on or near the unit, sometimes on the basement wall or stairwell. It is easily flipped by someone carrying boxes. Make sure it is on. Do not remove furnace panels or reach inside the cabinet; the checks in this guide stay outside the equipment for a reason.</p>
+<h2>5. Look at the outdoor intake and exhaust pipes</h2>
+<p>High-efficiency gas furnaces often vent through white PVC pipes that exit the side of the house. In snowy or icy weather, drifting snow, frost or a bird nest can block those pipes, and the furnace will shut itself down for safety. If you can reach them safely from the ground, gently clear snow and ice away by hand. Never chip at a pipe with a metal tool, and never run a furnace with a blocked exhaust to &quot;see if it helps.&quot;</p>
+<p>If your system is a heat pump instead of a gas furnace, some cool air during defrost cycles is normal, and auxiliary heat should take over. A heat pump blowing truly cold air for long stretches in mild weather still deserves a service call.</p>
+<h2>6. Give it one reset — then stop resetting</h2>
+<p>Many furnaces will retry on their own after a fault clears. If you found and fixed an obvious cause, such as a clogged filter, turning the thermostat off for a minute and back to Heat is a reasonable single reset. Some models have a small viewing window with a blinking status light; note the blink pattern and tell the technician, because it often identifies the fault.</p>
+<p>What you should not do is keep cycling power or pressing resets hoping the furnace catches. Repeated failed ignition attempts on a gas appliance are a safety issue, and modern controls lock out after several tries for exactly that reason. One reset after fixing a clear cause is troubleshooting. Five resets is gambling.</p>
+<h2>7. Know the smells and sounds that mean stop</h2>
+<p>A faint dusty smell on the first heating run of the season is usually dust burning off. A strong rotten-egg smell is different: that is the odorant added to natural gas. Do not touch switches, do not relight anything, get everyone outside and call your gas utility or 911 from a safe distance.</p>
+<p>Other stop-now signs include a carbon monoxide alarm sounding, soot or scorch marks around the furnace, a loud bang on ignition, grinding or squealing from the blower, and water pooling under the unit. Carbon monoxide is odorless, which is why working CO alarms near sleeping areas matter all winter, especially with gas heat.</p>
+<h2>8. Keep the house safe while you wait for help</h2>
+<p>If the furnace is down and a technician cannot come until tomorrow, protect pipes and people first. Keep interior doors open so heat from any safe source circulates, let faucets drip in extreme cold if your plumber advises it, and know where your main water shutoff is. Electric space heaters can warm one room, but keep them at least three feet from anything that can burn, plug them directly into a wall outlet, and never leave them running unattended or while you sleep.</p>
+<p>Never use an oven, grill or generator to heat the house. Generators belong outdoors, well away from windows, because exhaust can fill a home with carbon monoxide in minutes.</p>
+<h2>Repair or call a pro?</h2>
+<p>Call a licensed heating technician if the thermostat, filter, vents and breaker checks do not restore warm air, if the furnace starts and stops every few minutes, or if you see any of the warning signs above. Gas valves, igniters, flame sensors, heat exchangers and refrigerant circuits are professional work. Turn off power at the service switch before any inspection beyond a filter change, and leave gas lines entirely to the pros. A same-week December appointment is worth booking early, before a cold snap fills every schedule in town.</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Smart_heating_control_unit_displayed_on_a_wall_with_power_indicator_lights_showing_status_in_a_home_setting.jpg/1280px-Smart_heating_control_unit_displayed_on_a_wall_with_power_indicator_lights_showing_status_in_a_home_setting.jpg" alt="Furnace Blowing Cold Air? 8 Checks Before You Call for Help" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons</p>
+</div>
+<h2>Common mistakes to avoid</h2>
+<p><b>Leaving the fan set to On.</b> Constant fan operation blows unheated air between cycles and makes a working furnace feel broken. Use Auto in heating season.</p>
+<p><b>Closing vents to &quot;save money.&quot;</b> Blocked supplies and returns choke airflow and can trip safety limits. Keep vents open and unobstructed, tree and presents included.</p>
+<p><b>Resetting again and again.</b> One reset after fixing a clear cause is enough. Repeated ignition failures need a technician, not another try.</p>
+<p><b>Ignoring a gas smell or CO alarm.</b> Rotten-egg odor and carbon monoxide alarms are leave-and-call events, not troubleshooting prompts.</p>
+<h2>Frequently asked questions</h2>
+<p><b>Why does my furnace blow cold air at the start of a cycle?</b><br />A brief puff of cooler air can be normal while ducts warm up, especially with long duct runs. If the air stays cold for the whole cycle, check the thermostat fan setting, the filter and the breaker, then call a technician if heat does not return.</p>
+<p><b>How often should I change my furnace filter in winter?</b><br />Check a standard one-inch filter every month during heating season and replace it when it looks gray and loaded. Homes with pets or allergies may need changes more often; thicker media filters usually last longer, so follow the label on yours.</p>
+<p><b>Is it safe to sleep with a space heater running while the furnace is down?</b><br />It is safer not to. Keep space heaters three feet from bedding and furniture, plug them straight into the wall, and turn them off when you leave the room or go to bed. Extra blankets beat an unattended heater.</p>
+<p>Cold air from the vents is worth ten calm minutes of checks before you pay for an emergency visit. Thermostat, filter, vents and breaker solve many December no-heat scares — and if they do not, you will hand the technician a clear description instead of a guess.</p>
+<h2>Keep reading</h2>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/how-to-change-a-furnace-filter.html">How to Change a Furnace Filter: Size, MERV and How Often</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/best-space-heater-2026-how-to-choose.html">Best Space Heater 2026: How to Choose One and Use It Safely This Winter</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/best-humidifier-2026-how-to-choose.html">Best Humidifier 2026: How to Choose One for Dry Winter Air</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/how-to-flush-a-water-heater.html">How to Flush a Water Heater: The Yearly Job That Saves Money</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/tank-vs-tankless-water-heater-2026.html">Tank vs Tankless Water Heater: Which Costs Less in 2026?</a></p>
+<p><a href="https://theapplianceguideusa.blogspot.com/2026/12/dryer-not-heating-how-to-fix-it.html">Dryer Not Heating? How to Find the Fault and Fix It</a></p>
+
