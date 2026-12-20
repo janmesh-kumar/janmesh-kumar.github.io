@@ -1,0 +1,48 @@
+POST B — slot cozy-kitchen-B — LIVE immediately
+Title: Slow Cooker Chicken and Wild Rice Soup for Cold January Nights
+Labels: Soup Recipes, Slow Cooker, Chicken Recipes
+Slug: slow-cooker-chicken-wild-rice-soup
+Search description: A creamy slow cooker chicken and wild rice soup with carrots, mushrooms, and thyme. Dairy goes in last, and leftovers freeze beautifully too.
+HTML body (paste verbatim):
+<p>January is soup season in earnest: the holidays are over, the grocery budget is feeling it, and the slow cooker earns its counter space. Chicken and wild rice soup is the bowl Minnesota made famous — creamy, nutty, full of tender chicken and sweet carrots — and it is almost perfectly designed for a slow cooker, with one catch. Wild rice takes its time, chicken breast does not, and dairy curdles if it simmers all day. Get the order right and you come home to a soup that tastes like it came from a good deli. Get it wrong and you get shredded chicken strings in a split, grainy broth. This version gets it right, and it costs about $1.90 a bowl.</p>
+<!--more-->
+<p><b>By The Cozy Kitchen team</b> · Updated December 20, 2026</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Liat_Portal_for_Foodie_Disorder_-_Chicken_Soup_with_Rice_Noodles.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Chicken_Soup_with_Rice_Noodles.jpg" alt="Slow Cooker Chicken and Wild Rice Soup for Cold January Nights" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Liat Portal (HaJunkiyada), CC BY-SA 4.0, via Wikimedia Commons</p>
+</div>
+<p>The soup makes about 10 cups, six generous bowls. It reheats well for lunches, and unlike noodle soups — our <a href="https://everydaykitchenusa.blogspot.com/2026/12/chicken-noodle-soup-from-scratch.html">chicken noodle soup from scratch</a> included — the wild rice keeps its chew on day two instead of bloating into mush.</p>
+<h2>Wild rice is not rice, and blends are not wild rice</h2>
+<p>Wild rice is the seed of a North American aquatic grass, and it behaves like it: the dark grains need 45 to 60 minutes of simmering on the stovetop before they split and curl, and they stay pleasantly chewy even after hours in a slow cooker. A "wild rice blend," by contrast, is mostly brown, white, and red rice with a scattering of wild rice for looks. Blends cook in 35 to 45 minutes on the stovetop and will go soft and starchy over a long slow cook, thickening the soup whether you wanted that or not.</p>
+<p>Either works here, with adjusted timing. True wild rice, sold in 8- or 16-ounce bags for about $6 to $9 a pound, can go in at the start and cook the full 6 to 7 hours on low. A blend, usually $2.50 to $3.50 a pound, should go in for only the last 2 1/2 to 3 hours on low, or the soup turns porridge-like. Rinse whichever you use in a fine sieve first; it removes surface starch and any dust from processing. The recipe below is written for true wild rice, with the blend timing noted.</p>
+<h2>Ingredients</h2>
+<ul>
+<li>1 1/2 pounds boneless, skinless chicken thighs (about 6 thighs), or breasts if you prefer</li>
+<li>1 cup true wild rice, rinsed (or 1 cup wild rice blend, added later)</li>
+<li>1 medium yellow onion, diced (about 1 1/2 cups)</li>
+<li>3 medium carrots, peeled and sliced into 1/4-inch coins (about 1 1/2 cups)</li>
+<li>3 celery stalks, sliced (about 1 1/4 cups)</li>
+<li>8 ounces cremini mushrooms, sliced</li>
+<li>3 garlic cloves, minced</li>
+<li>6 cups low-sodium chicken broth</li>
+<li>1 teaspoon dried thyme, 1 bay leaf, 1 teaspoon kosher salt, 1/2 teaspoon black pepper</li>
+<li>3 tablespoons unsalted butter and 3 tablespoons all-purpose flour, for the finish</li>
+<li>1 cup half-and-half or heavy cream</li>
+<li>2 tablespoons chopped fresh parsley, and lemon wedges for serving</li>
+</ul>
+<p>Chicken thighs are the forgiving choice: their extra fat keeps them moist through a long cook, and at roughly $1.30 a pound they are half the price of breasts. If you use breasts, cut the cooking time to the short end of the range and shred them as soon as they hit 165°F, the USDA-recommended internal temperature for poultry.</p>
+<h2>Method: load it in the morning, finish it in 15 minutes</h2>
+<ol>
+<li>Add the onion, carrots, celery, mushrooms, garlic, wild rice, thyme, bay leaf, salt, and pepper to a 6-quart slow cooker. Lay the chicken thighs on top and pour in the broth. Keeping the chicken on top, partly out of the liquid, helps it cook gently instead of boiling.</li>
+<li>Cover and cook on LOW for 6 to 7 hours, or on HIGH for 3 to 3 1/2 hours, until the wild rice grains have split and curled and the chicken shreds easily. If using a wild rice blend, add it after 3 1/2 hours on low and cook 2 1/2 to 3 hours more.</li>
+<li>Lift the chicken onto a plate, discard the bay leaf, and shred the meat with two forks into bite-size pieces. Return it to the cooker.</li>
+<li>Make the creamy finish on the stovetop: melt the butter in a small saucepan over medium heat, whisk in the flour, and cook 1 minute. Slowly whisk in the half-and-half and simmer 2 to 3 minutes until it thickens to the consistency of gravy.</li>
+<li>Stir the cream mixture into the soup, cover, and let it warm on LOW for 15 to 20 minutes. Do not let it boil. Taste for salt, stir in the parsley, and serve with lemon wedges — a squeeze of lemon is the difference between rich and heavy.</li>
+</ol>
+<h2>Why the dairy goes in at the end</h2>
+<p>Milk and cream held at a simmer for hours break down: the proteins tighten, the emulsion splits, and you get a grainy soup with an oily sheen. Half-and-half is especially vulnerable because it has less fat to protect it. Adding a quick butter-and-flour roux at the end does three jobs at once — it thickens the broth to a silky body, it stabilizes the cream so the soup can sit on warm for an hour without splitting, and it lets you control the final consistency, since slow cookers vary in how much liquid they keep. The same principle is why our <a href="https://everydaykitchenusa.blogspot.com/2026/12/broccoli-cheddar-soup-from-scratch.html">broccoli cheddar soup</a> adds the cheese off the boil. If you want a lighter bowl, swap the half-and-half for whole milk and keep the roux; if you want it richer, heavy cream needs no apology.</p>
+<h2>The rotisserie chicken shortcut</h2>
+<p>On a weeknight, a $6 to $8 supermarket rotisserie chicken turns this into a dump-and-go soup with no raw meat to handle. Cook the rice, vegetables, and broth on low for 5 to 6 hours as written, then stir in 3 to 4 cups of shredded rotisserie chicken — white and dark meat both — for the last 30 minutes, just to heat it through. Adding it at the start would shred it into strings and dry out the breast meat. Save the carcass in the freezer; simmered with onion ends and carrot peels for an hour, it makes the broth for your next pot, which brings the cost per bowl down further.</p>
+<h2>Freezing, reheating, and variations worth trying</h2>
+<p>This soup freezes better than most creamy soups because the roux stabilizes it, but there is a texture caveat: wild rice keeps absorbing liquid as it sits, so a thawed soup will be thicker than the one you froze, and the grains will be a touch softer. Freeze it in 2-cup portions for up to 3 months, thaw overnight in the refrigerator, and reheat gently on the stovetop with a splash of broth or milk to loosen it, bringing it to a bare simmer rather than a rolling boil. FoodSafety.gov recommends using refrigerated leftovers within 3 to 4 days and reheating them to 165°F, which a steaming, just-simmering soup satisfies.</p>
+<p>For variations: stir in 2 cups of baby spinach or chopped kale at the end until just wilted; swap the mushrooms for a cup of frozen peas added with the cream; add a diced sweet potato with the carrots for a sweeter, heartier bowl; or make it smoky with 4 ounces of diced ham in place of half the chicken. A vegetarian version works with vegetable broth, chickpeas instead of chicken, and an extra cup of mushrooms for depth. Serve any of them with crusty bread or a grilled cheese for dunking, and January suddenly looks manageable. If creamy soups are your winter project, the <a href="https://everydaykitchenusa.blogspot.com/2026/11/creamy-butternut-squash-soup-winter.html">creamy butternut squash soup</a> is the next one to put in the rotation.</p>
