@@ -1,0 +1,51 @@
+POST E — slot E — LIVE immediately
+Title: Lease Renewal vs. Moving in January: Run the Numbers Before You Sign
+Labels: Renting Tips, Moving Costs, Lease Advice
+Slug: lease-renewal-vs-moving-in-january-costs
+Search description: Renewing at a higher rent or moving in January? Compare the true 12-month cost of both, including movers, deposits, and winter rent deals today.
+HTML body (paste verbatim):
+<p>Every January, a familiar envelope or email arrives: your lease renewal offer, usually with a rent increase attached and a deadline to decide. The instinct is to compare two numbers — your new rent versus the rent on that nicer place across town — and pick the smaller one. That comparison is rigged. Moving has a stack of one-time costs that never appear in a listing, and renewing has quiet costs of its own, from another year of high heating bills to a lease that ends in the worst moving month again. Run the full twelve-month math on both sides before you sign anything.</p>
+<!--more-->
+<p><b>By The Smooth Move team</b> · Updated December 21, 2026</p>
+<div style="text-align: center;">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Living_room_%2815246771173%29.jpg/1280px-Living_room_%2815246771173%29.jpg" alt="Lease Renewal vs. Moving in January: Run the Numbers Before You Sign" style="max-width: 100%; height: auto;" />
+<p style="font-size: 13px; color: #666;">Photo: Carlos ZGZ, CC0 1.0, via Wikimedia Commons</p>
+</div>
+<p>January tilts this decision in a specific way. Rental demand tends to soften in winter — research from Apartment List and Zillow has generally found asking rents and competition easing compared with summer peaks, though the effect varies by city — while moving services are at their cheapest and most available. At the same time, your current landlord would rather renew you than turn a unit in the coldest month, which gives you negotiating leverage that disappears by spring. Both sides of the ledger have a January discount. The question is which one is bigger for you.</p>
+<h2>Step 1: Price the renewal honestly</h2>
+<p>Start with the offer in front of you. Multiply the new monthly rent by twelve. Then add the costs of staying that people forget: renters insurance if your lease requires it, parking or amenity fees, pet rent, and the utility reality of your current unit. If your apartment is drafty and you pay for heat, your true monthly cost in winter is rent plus a heating bill that might run $120 to $250 in a cold month for electric heat. A renewal at $1,450 with $200 winter heat is not obviously cheaper than a move to $1,500 with heat included.</p>
+<p>Also price the term, not just the rent. A 12-month renewal signed in January ends next January, locking you into winter decisions forever. Ask about a 15- or 18-month term that lands your next move in spring or summer, or a shorter term if you expect a job or life change. Landlords sometimes price longer terms more gently because it saves them a turnover. And note any changes beyond rent: new fees, a switch to month-to-month pricing after the term, or clauses about renewal notice periods. The deadline in the letter is real, but it is also the start of a negotiation, not the end of one.</p>
+<h2>Step 2: Price the move completely</h2>
+<p>Now build the moving column with the same honesty. For a local move of a one- or two-bedroom in January, typical one-time costs include:</p>
+<ul>
+<li><b>Movers or truck:</b> roughly $300 to $700 for a DIY truck move, or $450 to $1,100 for local movers, with January weekday rates at the friendly end.</li>
+<li><b>Boxes and supplies:</b> $50 to $150 bought new, less with free boxes.</li>
+<li><b>Application fees:</b> often $35 to $75 per adult at the new place.</li>
+<li><b>Deposit timing:</b> the new security deposit — commonly one month's rent — is usually due before your old deposit returns, so even if the money eventually balances, you need the cash float.</li>
+<li><b>Overlap rent:</b> even three days of double rent on a $1,500 apartment is about $150; a full month of overlap wipes out most January savings.</li>
+<li><b>Cleaning and repairs</b> at the old place: $100 to $250 for a professional clean, plus any deposit deductions you can foresee.</li>
+<li><b>Utility setup, address changes, and small purchases</b> — shower curtain, window coverings that fit new windows, a router fee — easily $100 to $300 in the first month.</li>
+</ul>
+<p>Our detailed breakdown of <a href="https://thesmoothmoveusa.blogspot.com/2026/12/how-much-does-it-cost-to-move-a-2-bedroom-apartment-in-2026.html">what a 2-bedroom move costs</a> can help you sanity-check the mover line, and the <a href="https://thesmoothmoveusa.blogspot.com/2026/12/how-much-does-it-cost-to-rent-a-moving-truck-2026.html">moving truck rental guide</a> covers the DIY column. The point is not precision to the dollar; it is refusing to compare twelve months of rent against a single month's difference.</p>
+<h2>Step 3: Compare twelve months against twelve months</h2>
+<p>Here is a worked example. Your renewal offer is $1,525 a month, up from $1,450. A comparable place across town lists at $1,450 in January, with heat included, while your current heat costs you about $140 a month averaged across the year. Moving costs you $800 all-in: movers, supplies, application fees, cleaning, and a few days of overlap.</p>
+<p>Staying costs $1,525 times twelve, plus $140 times twelve in heat: $19,980 for the year. Moving costs $1,450 times twelve, plus $800 one-time: $18,200. The move saves about $1,780 over the year, and the $800 moving cost pays for itself in roughly five and a half months. If you expect to stay in the new place at least a year, moving wins clearly.</p>
+<p>Now flip it. Suppose the new place is $1,500, heat is not included, and your moving costs are $1,100 because of overlap and a longer distance. Moving totals $19,100 plus the same heat you pay now, versus $19,980 staying — a saving of only about $880, which evaporates if anything goes sideways, and buys you the disruption of a winter move. In that case, renewing while negotiating the increase down may be the smarter play. The break-even rule of thumb: divide your total one-time moving cost by the true monthly saving. If the answer is more months than you realistically expect to stay, do not move for the money.</p>
+<h2>Step 4: Negotiate the renewal before you decide</h2>
+<p>Before choosing, use your leverage. A landlord facing a January vacancy faces a slow leasing season, turnover cleaning and repairs that commonly run into the hundreds of dollars, and weeks of lost rent. That is real money, and a good tenant who pays on time is worth keeping. Ask, in writing, for one or more of: a smaller increase, a free month or waived fees, a longer term at the offered rate, or specific repairs and upgrades — weatherstripping, a serviced furnace, repainting — included in the renewal.</p>
+<p>Bring evidence, not emotion: two or three comparable January listings at lower rents, your on-time payment record, and a specific counteroffer. If you have genuinely found a better place, saying so plainly is not a bluff; it is information. Many renewal increases shrink the moment a tenant demonstrates they have options. If the landlord will not budge and the math favors moving, you have your answer with a clear conscience.</p>
+<h2>Step 5: Weigh what the spreadsheet cannot</h2>
+<p>Money is the frame, not the whole picture. Commute time has a dollar value — an extra 20 minutes each way is roughly 160 hours a year. So do a quieter street, a second bathroom, in-unit laundry, a landlord who fixes things, and a unit that holds heat in January. Conversely, moving costs you weekends of packing, the risk of a worse neighbor situation, and the stress of a winter move, which is manageable but real. Our guide to <a href="https://thesmoothmoveusa.blogspot.com/2026/12/moving-in-january-why-it-is-the-cheapest-month-and-how-to-handle-the-cold.html">moving in January</a> covers handling the cold if you decide to go.</p>
+<p>Also think about timing beyond this year. Moving in January often means signing a lease that ends in January, repeating the cycle. If you move, ask for a 13- to 15-month initial term to shift your future move into a warmer, more flexible season; landlords with a winter vacancy are often receptive. If you renew, the same trick applies. The best lease end date is one you chose on purpose.</p>
+<h2>If you decide to move, protect the exit</h2>
+<p>Give notice exactly as your lease requires, in writing, and keep proof. Photograph the unit's condition at move-out, clean to the standard in our <a href="https://thesmoothmoveusa.blogspot.com/2026/12/move-out-cleaning-checklist-get-deposit-back.html">move-out cleaning checklist</a>, and confirm where the deposit refund will be sent and by what deadline your state requires it. If your dates do not line up and you are tempted to leave early, read our guide to <a href="https://thesmoothmoveusa.blogspot.com/2026/12/how-to-break-a-lease-early-without-paying-for-every-remaining-month.html">breaking a lease early</a> before assuming you owe every remaining month — mitigation rules and replacement tenants change the math in many states.</p>
+<h2>The decision in one page</h2>
+<ol>
+<li>Renewal true cost: new rent times twelve, plus fees, plus your real utility bills.</li>
+<li>Moving true cost: new rent times twelve, plus every one-time cost, including overlap and deposit float.</li>
+<li>Break-even months: one-time moving cost divided by true monthly saving.</li>
+<li>Negotiate the renewal with January listings as evidence before deciding.</li>
+<li>Adjust the term so your next decision does not land in January again.</li>
+<li>Factor commute, heat, noise, and management quality as real value.</li>
+</ol>
+<p>Run those numbers and the renewal letter stops being a pressure tactic and becomes what it should be: one offer among your options. Sometimes the right answer is to stay, sign, and spend January warm at home. Sometimes it is to take the winter discount, hire the movers while their calendars are empty, and start the year in a place that costs less and heats better. Either way, decide with the full twelve-month picture in front of you — that is the only comparison that tells the truth.</p>
