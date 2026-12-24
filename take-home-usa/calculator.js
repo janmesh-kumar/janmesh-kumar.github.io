@@ -110,6 +110,10 @@ function stateTaxCalc(state,gross,pretax,status){
   if(state==='pa')return gross*0.0307; // PA taxes 401(k) deferrals: no pretax reduction, no standard deduction
   if(state==='nc'){var ded={single:12750,mfs:12750,mfj:25500,hoh:19125}[status]||12750;
     return Math.max(0,gross-pretax-ded)*0.0349;} // 2027 NC rate 3.49% after NC standard deduction
+  if(state==='il'){var agi=gross-pretax; // IL starts from federal AGI: 401(k) deferral reduces IL tax
+    var cap=(status==='mfj')?500000:250000;
+    var ex=agi>cap?0:((status==='mfj')?6050:3025); // 2027 IL-700-T: $3,025 exemption per allowance, lost above AGI cap
+    return Math.max(0,agi-ex)*0.0495;} // 2027 IL rate 4.95% (IL Dept. of Revenue Booklet IL-700-T, eff. 1 Jan 2027)
   return 0;
 }
 function fmt(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
@@ -120,7 +124,7 @@ function runPaycheck(form){
   var st=stateTaxCalc(state,r.grossAnnual,r.pretax401k,status);
   var total=r.federalTax+r.socialSecurity+r.medicare+r.additionalMedicare+st;
   var net=r.grossAnnual-r.pretax401k-total;
-  var names={tx:'Texas state income tax',fl:'Florida state income tax',pa:'Pennsylvania state tax (3.07%)',nc:'North Carolina state tax (2027: 3.49% after deduction)'};
+  var names={tx:'Texas state income tax',fl:'Florida state income tax',pa:'Pennsylvania state tax (3.07%)',nc:'North Carolina state tax (2027: 3.49% after deduction)',il:'Illinois state tax (2027: 4.95% after $3,025 exemption)'};
   form.querySelector('.result').innerHTML='<div class="big">Take-home pay: '+fmt(net/periods)+' per paycheck</div><table>'+
   '<tr><td>Gross pay per paycheck</td><td>'+fmt(r.grossAnnual/periods)+'</td></tr>'+
   '<tr><td>Federal income tax (2027)</td><td>-'+fmt(r.federalTax/periods)+'</td></tr>'+
