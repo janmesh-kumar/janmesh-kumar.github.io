@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Update Stuck, Failing, or Looping? Work Through These Fixes in Order | The Tech Fix</title>
+<meta name="description" content="Windows Update Stuck, Failing, or Looping? Work Through These Fixes in Order">
+<link rel="stylesheet" href="https://janmesh-kumar.github.io/the-tech-fix/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MM4ZJR6JZL"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-MM4ZJR6JZL');
+</script>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="https://janmesh-kumar.github.io/the-tech-fix/">The Tech Fix</a>
+<nav><a href="https://janmesh-kumar.github.io/the-tech-fix/about.html">About</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/privacy-policy.html">Privacy Policy</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/contact.html">Contact</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/disclaimer.html">Disclaimer</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/quick-fixes.html">Quick Fixes</a>
+<a href="https://janmesh-kumar.github.io/the-tech-fix/start-here.html">Start Here</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Windows Update Stuck, Failing, or Looping? Work Through These Fixes in Order</h1>
+<p class="meta">Published 2026-12-29</p>
+<p>January is when a lot of Windows PCs get their first serious update of the year — and when a surprising number of them sit at 0 percent, fail at 73 percent, restart, roll back, and cheerfully offer the same update again. If that is your machine right now, do not start by downloading random "update fixer" tools or deleting folders you found in a forum post from 2017. Windows Update problems usually have ordinary causes: a pending restart, a nearly full drive, a corrupted download cache, a damaged system file, or a driver that does not get along with the new build. Microsoft's own support guidance follows a sensible ladder, from simple checks to an in-place repair, and that order matters. Work from the top of this list down, stop when the update installs, and you will fix most stuck updates without losing files or paying anyone.</p>
+<a name='more'></a>
+<p><b>By The Tech Fix team</b> · Updated December 29, 2026</p>
+<div style="text-align: center;"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Laptop_computer.jpeg/1280px-Laptop_computer.jpeg" alt="Windows Update Stuck, Failing, or Looping? Work Through These Fixes in Order" style="max-width: 100%; height: auto;" /><p style="font-size: 13px; color: #666;">Photo: KK IN HK, CC BY-SA 4.0, via Wikimedia Commons</p></div>
+<h2>Before you fix anything: back up and plug in</h2>
+<p>Two minutes of preparation prevents the worst outcomes. Plug a laptop into power — Microsoft's update process can stall or roll back if the battery runs low mid-install — and save your work. Then make sure you have a current backup of anything you cannot replace. If you have never set one up, our guide on <a href="https://janmesh-kumar.github.io/the-tech-fix/how-to-back-up-your-computer-windows-and-mac-before-something-goes-wrong.html">how to back up your computer before something goes wrong</a> walks through the options in plain language. Finally, write down the exact error code if Windows shows one, such as a code beginning with 0x800. You may not need it, but if you end up searching Microsoft's support site or talking to a technician, that code is the difference between a targeted fix and guesswork.</p>
+<h2>Step 1: Restart properly, then check free space</h2>
+<p>It sounds too simple, which is why people skip it. A full restart — Start, Power, Restart, not Shut down followed by turning it back on, and not just closing the lid — clears pending operations that can block the next update. Fast Startup can make "Shut down" closer to sleep, so Restart is the reliable choice. After the restart, go to Settings, then Windows Update, and choose Check for updates rather than assuming the old failure message is still current.</p>
+<p>Next, check storage. Go to Settings, System, Storage and look at free space on the C: drive. Feature updates need considerably more room than monthly security patches because Windows keeps a copy of the previous version for rollback. As a practical rule, try to keep at least 20 to 30 gigabytes free before a big update, and more is better. Empty the Recycle Bin, clear Downloads of installers you no longer need, and use Storage Sense or the Temporary files cleanup in that same Storage page to remove old update leftovers and temporary files safely. Do not manually delete the Windows folder, System32, or anything you cannot identify. If the drive is nearly full and the PC has also felt sluggish for months, our rundown of <a href="https://janmesh-kumar.github.io/the-tech-fix/why-is-my-windows-pc-so-slow-12-fixes-that-actually-work.html">12 fixes for a slow Windows PC</a> covers the usual space and startup culprits.</p>
+<h2>Step 2: Give it time, and check the obvious blockers</h2>
+<p>Some "stuck" updates are just slow, especially on older hard drives rather than solid-state drives, or when the percentage sits still while Windows works through a large component. If there is disk activity or the percentage changes even occasionally, give it a solid hour plugged in before intervening.</p>
+<p>While you wait, rule out the simple blockers. Disconnect nonessential USB devices such as external drives, printers, and docks, which occasionally interfere with restarts. If you use a VPN or third-party antivirus, note that Microsoft recommends keeping security software up to date and, if an update repeatedly fails, checking whether that software is interfering — but do not leave the PC unprotected while you experiment; Windows Security will normally step in if a third-party product is removed. Check the date and time are correct, too, since a badly wrong clock can break the secure connections update servers expect. And if the PC will not power on at all after a failed update, that is a different problem; start with our checklist for <a href="https://janmesh-kumar.github.io/the-tech-fix/computer-wont-turn-on-what-to-check-before-you-call-for-help.html">a computer that will not turn on</a> before assuming the update killed it.</p>
+<h2>Step 3: Run the Windows Update troubleshooter</h2>
+<p>Microsoft builds a diagnostic tool into Windows for exactly this situation. On Windows 11, open Settings, System, Troubleshoot, Other troubleshooters, and run the Windows Update troubleshooter. On Windows 10, the path is Settings, Update and Security, Troubleshoot, Additional troubleshooters. Let it finish, apply any fixes it offers, restart if prompted, and try the update again. The troubleshooter can restart update services, clear certain pending states, and flag problems it cannot fix itself. It is free and official, so it belongs early in the sequence.</p>
+<h2>Step 4: Pause, resume, and retry cleanly</h2>
+<p>If an update has failed several times in a row, pausing updates and then resuming can clear a wedged download state. In Settings, Windows Update, choose Pause updates, wait a moment, then Resume updates and check again. Windows will re-scan and, in many cases, download a fresh copy rather than retrying the same damaged package. Smaller pending updates can go first, but do not install optional drivers blindly; if your PC works fine, optional means optional.</p>
+<h2>Step 5: Repair system files with DISM and SFC</h2>
+<p>When updates keep failing with component or corruption errors, the Windows component store itself may be damaged. Microsoft's support documentation recommends two built-in tools, run from an administrator Command Prompt or Windows Terminal. Right-click Start, choose Terminal (Admin) or Command Prompt (Admin), and run the DISM tool first:</p>
+<p><b>DISM /Online /Cleanup-Image /RestoreHealth</b></p>
+<p>DISM checks the component store against Windows Update and repairs it. It can sit at a percentage for a while — that is normal — and it needs an internet connection. When it finishes, run the System File Checker:</p>
+<p><b>sfc /scannow</b></p>
+<p>SFC scans protected system files and replaces corrupted ones from the component store DISM just repaired, which is why the order matters. Restart when both are done, then try Windows Update again. Note any exact error message either tool reports. Neither tool deletes your documents or programs.</p>
+<h2>Step 6: Reset the Windows Update components</h2>
+<p>If the update cache itself is poisoned, Windows keeps redownloading or reusing a bad package. Microsoft's support guidance describes resetting the Windows Update components: stopping the update-related services, renaming the SoftwareDistribution and catroot2 folders so Windows rebuilds them fresh, and restarting the services. This is more hands-on than the earlier steps, and it should be done by following Microsoft's current instructions for your version of Windows rather than a copied script from an old blog, because service names and paths have changed over the years. Renaming is safer than deleting, since you can undo it, and the first check afterward will take longer — that is expected. If service commands make you uneasy, a local shop diagnostic typically runs $50 to $120, though prices vary.</p>
+<h2>When error codes actually matter</h2>
+<p>Not every failure needs decoding, but a repeated identical code is a clue worth using. Codes in the 0x800700xx family often relate to access, storage, or file problems; 0x8024xxxx codes commonly involve the update service or download; and feature-update failures may show codes such as 0xC1900101, which Microsoft associates with driver-related rollback issues. Search the exact code on support.microsoft.com and follow the article for your Windows version, and check Microsoft's Windows release health dashboard for known issues — sometimes the correct fix is to pause and wait for a corrected release.</p>
+<h2>Last resort: the in-place repair install</h2>
+<p>If nothing above works, Microsoft offers a repair path that reinstalls Windows over itself while keeping your files, settings, and most applications: downloading the current Windows installation media with the Media Creation Tool (for Windows 10) or the Windows 11 Installation Assistant or ISO, then running setup from within Windows and choosing to keep personal files and apps. This replaces damaged system components wholesale, which is why it succeeds where targeted repairs fail. Back up first, plug in, allow an hour or more, and read every setup screen — the keep-files option must be selected. If setup offers only "Nothing" to keep, stop; the media likely does not match your installed edition.</p>
+<h2>Mistakes that make a stuck update worse</h2>
+<p><b>Cutting power during "Working on updates."</b> Unless the machine has been frozen with no disk activity for several hours, let it work or use the recovery options Windows offers after repeated failed starts.</p>
+<p><b>Deleting system folders by hand.</b> The SoftwareDistribution folder should be renamed through the proper reset process, not deleted while services are running, and the WinSxS folder should never be pruned manually.</p>
+<p><b>Installing registry cleaners and "driver updaters."</b> These rarely fix update failures and sometimes cause them. Drivers should come from Windows Update or the PC or component manufacturer.</p>
+<h2>Frequently asked questions</h2>
+<p><b>How long should I wait on a stuck percentage?</b> On a plugged-in PC with disk activity, an hour is reasonable for a large update, longer on an old hard drive. If there is no activity and no change for several hours, a restart and the steps above are justified.</p>
+<p><b>Will pausing updates leave me unprotected?</b> Pausing briefly to clear a failure is fine. Pausing for months is not, because monthly security fixes matter. Resume as soon as the immediate problem is sorted.</p>
+<p><b>Do I need to pay for a fix?</b> Usually not. Every step here uses free Microsoft tools. Paying a shop makes sense when hardware is suspect, the PC will not boot, or you simply do not want to run command-line repairs yourself.</p>
+<p>Work the ladder in order — restart, space, troubleshooter, pause and resume, DISM and SFC, component reset, and only then an in-place repair — and most January update loops end with a clean install and a PC that is current again. The update was rarely the enemy; it was usually pointing at something small that needed attention first.</p>
+</main>
+<footer>
+<div class="wrap"><p>&copy; 2026 The Tech Fix. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
